@@ -2,10 +2,10 @@
  {
   "source": "albamon",
   "url": "https://www.albamon.com/jobs/detail/502075413",
-  "title": "AI 활용 애니메이터 구인 - 라라스튜디오 (부천 지사)",
+  "title": "라라스튜디오 AI 활용 애니메이터 구인 - 라라스튜디오 (부천 지사)",
   "company": "라라스튜디오",
   "location": "경기 부천시",
-  "employment": "계약직, 정규직",
+  "employment": "아르바이트",
   "summary": "라라스튜디오에서 채용을 진행합니다. 업직종:그래픽·영상·편집디자인 근무기간:1년이상 복리후생:국민연금,고용보험,산재보험,건강보험",
   "tools": [],
   "deadline": "2026-12-27",
@@ -21,39 +21,10 @@
   "revenue_year": "2025",
   "revenue_growth": null,
   "revenue_trend": "",
-  "kind": "job",
+  "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-29T12:12:02+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
- },
- {
-  "source": "linkedin",
-  "url": "https://www.linkedin.com/jobs/view/4491282333",
-  "title": "Unreal Artist (Automotive)",
-  "company": "ALTEN Korea",
-  "location": "송도국제도시",
-  "employment": "",
-  "summary": "[ALTEN Introduction] ALTEN GROUP ALTEN GROUP은 1988년 프랑스에서 설립된 R&D 및 기술 정보 시스템 분야의 세계적인 선도 기업으로 전세계 30개국에 진출하여 다양한 산업 분야의 글로벌 기업들과 프로젝트를 진행하고 세계적인 입지를 확고히 다진 글로벌 기업입니다. ALTEN KOREA 알텐코리아(ALTEN Korea)는 1988년 프랑스에서 설립된 글로벌…",
-  "tools": [
-   "ComfyUI"
-  ],
-  "deadline": null,
-  "salary": "",
-  "avg_salary": null,
-  "avg_salary_src": "",
-  "employees": null,
-  "jp_rating": null,
-  "jp_reviews": null,
-  "jp_url": "",
-  "co_size": "",
-  "revenue": null,
-  "revenue_year": "",
-  "revenue_growth": null,
-  "revenue_trend": "",
-  "kind": "job",
-  "rv": 9,
-  "first_seen": "2026-11-29T12:12:02+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "remember",
@@ -80,7 +51,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-28T00:29:12+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "albamon",
@@ -107,7 +78,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-28T00:29:12+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "albamon",
@@ -134,7 +105,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-27T00:39:12+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "albamon",
@@ -161,7 +132,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-26T00:57:19+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "albamon",
@@ -188,7 +159,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-26T00:57:19+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "incruit",
@@ -215,7 +186,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-25T01:13:26+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "incruit",
@@ -242,7 +213,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-24T15:20:15+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "jobkorea",
@@ -269,7 +240,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-24T01:22:58+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "remember",
@@ -414,7 +385,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-22T22:32:53+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "wanted",
@@ -470,7 +441,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-20T23:17:30+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "mediajob",
@@ -497,7 +468,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-15T21:55:25+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "wanted",
@@ -648,33 +619,6 @@
   "last_seen": "2026-11-28T23:27:28+09:00"
  },
  {
-  "source": "albamon",
-  "url": "https://www.albamon.com/jobs/detail/120288023",
-  "title": "제이예스㈜ [평일4시간] PC용 캡컷 & 그록 AI 영상 편집 담당 알바 모집",
-  "company": "제이예스㈜",
-  "location": "서울 영등포구",
-  "employment": "아르바이트",
-  "summary": "제이예스(주)에서 채용을 진행합니다. 업직종:그래픽·영상·편집디자인,동영상촬영·편집 근무기간:3개월~6개월 복리후생:국민연금,고용보험,산재보험,건강보험,월차 우대조건:유사업무경험우대,인근거주우대",
-  "tools": [],
-  "deadline": "2026-12-03",
-  "salary": "",
-  "avg_salary": null,
-  "avg_salary_src": "",
-  "employees": null,
-  "jp_rating": null,
-  "jp_reviews": null,
-  "jp_url": "",
-  "co_size": "",
-  "revenue": null,
-  "revenue_year": "",
-  "revenue_growth": null,
-  "revenue_trend": "",
-  "kind": "gig",
-  "rv": 9,
-  "first_seen": "2026-11-13T22:22:05+09:00",
-  "last_seen": "2026-11-22T22:32:53+09:00"
- },
- {
   "source": "editmon",
   "url": "https://editmon.com/work/employ_detail.html?no=15837",
   "title": "가온벤처스 회사 유튜브 영상 관련 업무",
@@ -730,7 +674,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-11T11:12:05+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "jobkorea",
@@ -757,7 +701,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-10T22:42:22+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "jobkorea",
@@ -784,7 +728,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-10T22:42:22+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "mediajob",
@@ -811,7 +755,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-10T22:42:22+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "albamon",
@@ -838,7 +782,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-09T23:14:44+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "jobkorea",
@@ -865,7 +809,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "jobkorea",
@@ -892,7 +836,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "jobkorea",
@@ -922,7 +866,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "jobkorea",
@@ -949,7 +893,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "jobkorea",
@@ -976,7 +920,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "jobkorea",
@@ -1003,7 +947,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "jobkorea",
@@ -1030,7 +974,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "jobkorea",
@@ -1057,7 +1001,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "jobkorea",
@@ -1084,7 +1028,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "jobkorea",
@@ -1111,7 +1055,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "jobkorea",
@@ -1140,7 +1084,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "jobkorea",
@@ -1169,7 +1113,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "jobkorea",
@@ -1282,7 +1226,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-04T11:39:02+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "albamon",
@@ -1309,7 +1253,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-03T12:40:31+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "mediajob",
@@ -1345,34 +1289,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-10-26T09:39:51+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
- },
- {
-  "source": "saramin",
-  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55363872",
-  "title": "[더파운더즈] 모션그래픽(3D/AI영상) 디자인 매니저",
-  "company": "(주)더파운더즈",
-  "location": "서울 강남구",
-  "employment": "정규직",
-  "summary": "채용공고 상세 K뷰티 #글로벌뷰티 #스타트업 #커리어 성장 #J커브기업 #화장품스타트업 #아누아 #올리브영 #디자인 #AI #모션",
-  "tools": [],
-  "deadline": "상시",
-  "salary": "",
-  "avg_salary": null,
-  "avg_salary_src": "",
-  "employees": null,
-  "jp_rating": 3.1,
-  "jp_reviews": 182,
-  "jp_url": "https://www.jobplanet.co.kr/companies/331898/reviews",
-  "co_size": "준대기업",
-  "revenue": null,
-  "revenue_year": "",
-  "revenue_growth": null,
-  "revenue_trend": "",
-  "kind": "job",
-  "rv": 4,
-  "first_seen": "2026-10-22T19:30:53+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "mediajob",
@@ -1406,6 +1323,33 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-10-22T19:30:53+09:00",
+  "last_seen": "2026-11-29T23:29:32+09:00"
+ },
+ {
+  "source": "saramin",
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55363872",
+  "title": "[더파운더즈] 모션그래픽(3D/AI영상) 디자인 매니저",
+  "company": "(주)더파운더즈",
+  "location": "서울 강남구",
+  "employment": "정규직",
+  "summary": "채용공고 상세 K뷰티 #글로벌뷰티 #스타트업 #커리어 성장 #J커브기업 #화장품스타트업 #아누아 #올리브영 #디자인 #AI #모션",
+  "tools": [],
+  "deadline": "상시",
+  "salary": "",
+  "avg_salary": null,
+  "avg_salary_src": "",
+  "employees": null,
+  "jp_rating": 3.1,
+  "jp_reviews": 182,
+  "jp_url": "https://www.jobplanet.co.kr/companies/331898/reviews",
+  "co_size": "준대기업",
+  "revenue": null,
+  "revenue_year": "",
+  "revenue_growth": null,
+  "revenue_trend": "",
+  "kind": "job",
+  "rv": 4,
+  "first_seen": "2026-10-22T19:30:53+09:00",
   "last_seen": "2026-11-29T12:12:02+09:00"
  },
  {
@@ -1436,7 +1380,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-10-22T09:51:28+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "jobkorea",
@@ -1463,7 +1407,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-10-20T10:12:56+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "wanted",
@@ -1555,33 +1499,6 @@
   "last_seen": "2026-11-24T15:20:15+09:00"
  },
  {
-  "source": "saramin",
-  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55330331",
-  "title": "[와트니] [인턴] AI 숏드라마 PD 채용",
-  "company": "(주)와트니",
-  "location": "경기 용인시 수지구",
-  "employment": "인턴직",
-  "summary": "채용공고 상세",
-  "tools": [],
-  "deadline": "상시",
-  "salary": "",
-  "avg_salary": 6321,
-  "avg_salary_src": "사람인 기업정보",
-  "employees": null,
-  "jp_rating": null,
-  "jp_reviews": null,
-  "jp_url": "https://www.jobplanet.co.kr/companies/543441/reviews",
-  "co_size": "중소기업",
-  "revenue": null,
-  "revenue_year": "",
-  "revenue_growth": null,
-  "revenue_trend": "",
-  "kind": "job",
-  "rv": 4,
-  "first_seen": "2026-10-19T20:08:05+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
- },
- {
   "source": "jobkorea",
   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50200696",
   "title": "[Blue Garage] AI Artist / AI Content Producer",
@@ -1608,6 +1525,33 @@
   "revenue_trend": "up",
   "kind": "job",
   "rv": 9,
+  "first_seen": "2026-10-19T20:08:05+09:00",
+  "last_seen": "2026-11-29T23:29:32+09:00"
+ },
+ {
+  "source": "saramin",
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55330331",
+  "title": "[와트니] [인턴] AI 숏드라마 PD 채용",
+  "company": "(주)와트니",
+  "location": "경기 용인시 수지구",
+  "employment": "인턴직",
+  "summary": "채용공고 상세",
+  "tools": [],
+  "deadline": "상시",
+  "salary": "",
+  "avg_salary": 6321,
+  "avg_salary_src": "사람인 기업정보",
+  "employees": null,
+  "jp_rating": null,
+  "jp_reviews": null,
+  "jp_url": "https://www.jobplanet.co.kr/companies/543441/reviews",
+  "co_size": "중소기업",
+  "revenue": null,
+  "revenue_year": "",
+  "revenue_growth": null,
+  "revenue_trend": "",
+  "kind": "job",
+  "rv": 4,
   "first_seen": "2026-10-19T20:08:05+09:00",
   "last_seen": "2026-11-29T12:12:02+09:00"
  },
@@ -1695,34 +1639,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-15T09:47:57+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
- },
- {
-  "source": "saramin",
-  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55289685",
-  "title": "AI 영상 제작 (애니메이션)",
-  "company": "(주)코지니",
-  "location": "서울 관악구",
-  "employment": "정규직",
-  "summary": "채용공고 상세 주식회사 코지니 www.kosiny.com",
-  "tools": [],
-  "deadline": "상시",
-  "salary": "",
-  "avg_salary": 3408,
-  "avg_salary_src": "사람인 기업정보",
-  "employees": null,
-  "jp_rating": null,
-  "jp_reviews": null,
-  "jp_url": "https://www.jobplanet.co.kr/companies/518403/reviews",
-  "co_size": "중소기업",
-  "revenue": null,
-  "revenue_year": "",
-  "revenue_growth": null,
-  "revenue_trend": "",
-  "kind": "job",
-  "rv": 4,
-  "first_seen": "2026-10-14T19:30:30+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "jobkorea",
@@ -1754,7 +1671,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-10-14T19:30:30+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "jobkorea",
@@ -1786,6 +1703,33 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-10-14T19:30:30+09:00",
+  "last_seen": "2026-11-29T23:29:32+09:00"
+ },
+ {
+  "source": "saramin",
+  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55289685",
+  "title": "AI 영상 제작 (애니메이션)",
+  "company": "(주)코지니",
+  "location": "서울 관악구",
+  "employment": "정규직",
+  "summary": "채용공고 상세 주식회사 코지니 www.kosiny.com",
+  "tools": [],
+  "deadline": "상시",
+  "salary": "",
+  "avg_salary": 3408,
+  "avg_salary_src": "사람인 기업정보",
+  "employees": null,
+  "jp_rating": null,
+  "jp_reviews": null,
+  "jp_url": "https://www.jobplanet.co.kr/companies/518403/reviews",
+  "co_size": "중소기업",
+  "revenue": null,
+  "revenue_year": "",
+  "revenue_growth": null,
+  "revenue_trend": "",
+  "kind": "job",
+  "rv": 4,
+  "first_seen": "2026-10-14T19:30:30+09:00",
   "last_seen": "2026-11-29T12:12:02+09:00"
  },
  {
@@ -1813,7 +1757,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-14T10:21:42+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "jobplanet",
@@ -1870,7 +1814,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-13T12:08:45+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "jobplanet",
@@ -1955,7 +1899,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-11T10:12:29+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "wanted",
@@ -2053,7 +1997,93 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-10-09T11:31:15+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
+ },
+ {
+  "source": "jobkorea",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50080556",
+  "title": "[경력]AI콘텐츠 웹드라마 웹예능 PD/연출 경력 채용 공고",
+  "company": "㈜트루디",
+  "location": "서울 성동구 성수이로 69 (성수동2가, 삼화빌딩) 8층, 주식회사 트루디",
+  "employment": "정규직, 계약직",
+  "summary": "㈜트루디 [경력] 유튜브 IZZANA(이짜나) AI콘텐츠, 웹드라마, 웹예능 리얼리티 PD/연출 경력 채용 공고 ㈜트루디는 2021년에 설립된 회사로 사원수 10명 규모의 중소기업입니다. 서울 성동구 성수이로 69 (성수동2가, 삼화빌딩)에 위치하고 있으며, 콘텐츠 비지니스 (1. 오리지널 콘텐츠 기획/제작 2. 디지털캠페인/브랜드콘텐츠 기획 제작 사업)을 하고 있습니다. ~~~~~~ ~~…",
+  "tools": [],
+  "deadline": "2026-11-29",
+  "salary": "연 3,000~5,001만원",
+  "avg_salary": null,
+  "avg_salary_src": "",
+  "employees": null,
+  "jp_rating": null,
+  "jp_reviews": null,
+  "jp_url": "",
+  "co_size": "중소기업",
+  "revenue": null,
+  "revenue_year": "",
+  "revenue_growth": null,
+  "revenue_trend": "",
+  "kind": "job",
+  "rv": 9,
+  "first_seen": "2026-10-07T15:31:03+09:00",
+  "last_seen": "2026-11-29T23:29:32+09:00"
+ },
+ {
+  "source": "jobkorea",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50089944",
+  "title": "[CJ대기업계열사/분당/화상면접/워라벨] 유튜브 숏폼 ,AI콘텐츠 제작 담당",
+  "company": "㈜예스맨파워",
+  "location": "경기 성남시 분당구 서현로180번길 19 (서현동)",
+  "employment": "계약직",
+  "summary": "㈜예스맨파워에서 계약직 경력무관 채용을 진행합니다. 근무지는 경기 성남시 분당구 서현로180번길 19 (서현동)이며, 자세한 조건은 공고를 통해 확인할 수 있습니다.",
+  "tools": [],
+  "deadline": "2026-11-30",
+  "salary": "",
+  "avg_salary": null,
+  "avg_salary_src": "",
+  "employees": null,
+  "jp_rating": 3.7,
+  "jp_reviews": 59,
+  "jp_url": "",
+  "co_size": "",
+  "revenue": null,
+  "revenue_year": "",
+  "revenue_growth": null,
+  "revenue_trend": "",
+  "kind": "job",
+  "rv": 9,
+  "first_seen": "2026-10-07T15:31:03+09:00",
+  "last_seen": "2026-11-29T23:29:32+09:00"
+ },
+ {
+  "source": "jobkorea",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50116548",
+  "title": "[(주)두루픽스] AI 2D 애니메이션 제작 업무",
+  "company": "두루픽스",
+  "location": "서울 금천구 가산디지털1로 24 (가산동, 대륭테크노타운13차) 11층 1104호",
+  "employment": "정규직",
+  "summary": "[(주)두루픽스] AI 2D애니메이션 제작 두루픽스는 2005년에 설립된 콘텐츠 제작 전문기업으로, 현재 10명의 임직원이 함께하고 있는 중소기업입니다. 서울 금천구에 본사를 두고 있으며, 애니메이션·웹툰 기획 및 제작을 중심으로 건축모형 제작과 3D 설계 등 다양한 분야의 사업을 수행하고 있습니다. 포지션 및 자격요건 담당업무 - 애니메이션 제작 업무 : AI를 활용한 2D 애니메이션 제…",
+  "tools": [
+   "Seedance",
+   "Kling",
+   "Nano Banana",
+   "Midjourney"
+  ],
+  "deadline": "2026-12-05",
+  "salary": "연 2,600만원",
+  "avg_salary": 4202,
+  "avg_salary_src": "사람인 기업정보",
+  "employees": null,
+  "jp_rating": 2.7,
+  "jp_reviews": 15,
+  "jp_url": "https://www.jobplanet.co.kr/companies/194123/reviews",
+  "co_size": "중소기업",
+  "revenue": 262048,
+  "revenue_year": "2024",
+  "revenue_growth": 9.2,
+  "revenue_trend": "up",
+  "kind": "job",
+  "rv": 4,
+  "first_seen": "2026-10-07T15:31:03+09:00",
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "saramin",
@@ -2083,92 +2113,6 @@
   "revenue_year": "2025",
   "revenue_growth": -37.7,
   "revenue_trend": "down",
-  "kind": "job",
-  "rv": 4,
-  "first_seen": "2026-10-07T15:31:03+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
- },
- {
-  "source": "jobkorea",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50080556",
-  "title": "[경력]AI콘텐츠 웹드라마 웹예능 PD/연출 경력 채용 공고",
-  "company": "㈜트루디",
-  "location": "서울 성동구 성수이로 69 (성수동2가, 삼화빌딩) 8층, 주식회사 트루디",
-  "employment": "정규직, 계약직",
-  "summary": "㈜트루디 [경력] 유튜브 IZZANA(이짜나) AI콘텐츠, 웹드라마, 웹예능 리얼리티 PD/연출 경력 채용 공고 ㈜트루디는 2021년에 설립된 회사로 사원수 10명 규모의 중소기업입니다. 서울 성동구 성수이로 69 (성수동2가, 삼화빌딩)에 위치하고 있으며, 콘텐츠 비지니스 (1. 오리지널 콘텐츠 기획/제작 2. 디지털캠페인/브랜드콘텐츠 기획 제작 사업)을 하고 있습니다. ~~~~~~ ~~…",
-  "tools": [],
-  "deadline": "2026-11-29",
-  "salary": "연 3,000~5,001만원",
-  "avg_salary": null,
-  "avg_salary_src": "",
-  "employees": null,
-  "jp_rating": null,
-  "jp_reviews": null,
-  "jp_url": "",
-  "co_size": "중소기업",
-  "revenue": null,
-  "revenue_year": "",
-  "revenue_growth": null,
-  "revenue_trend": "",
-  "kind": "job",
-  "rv": 9,
-  "first_seen": "2026-10-07T15:31:03+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
- },
- {
-  "source": "jobkorea",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50089944",
-  "title": "[CJ대기업계열사/분당/화상면접/워라벨] 유튜브 숏폼 ,AI콘텐츠 제작 담당",
-  "company": "㈜예스맨파워",
-  "location": "경기 성남시 분당구 서현로180번길 19 (서현동)",
-  "employment": "계약직",
-  "summary": "㈜예스맨파워에서 계약직 경력무관 채용을 진행합니다. 근무지는 경기 성남시 분당구 서현로180번길 19 (서현동)이며, 자세한 조건은 공고를 통해 확인할 수 있습니다.",
-  "tools": [],
-  "deadline": "2026-11-30",
-  "salary": "",
-  "avg_salary": null,
-  "avg_salary_src": "",
-  "employees": null,
-  "jp_rating": 3.7,
-  "jp_reviews": 59,
-  "jp_url": "",
-  "co_size": "",
-  "revenue": null,
-  "revenue_year": "",
-  "revenue_growth": null,
-  "revenue_trend": "",
-  "kind": "job",
-  "rv": 9,
-  "first_seen": "2026-10-07T15:31:03+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
- },
- {
-  "source": "jobkorea",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50116548",
-  "title": "[(주)두루픽스] AI 2D 애니메이션 제작 업무",
-  "company": "두루픽스",
-  "location": "서울 금천구 가산디지털1로 24 (가산동, 대륭테크노타운13차) 11층 1104호",
-  "employment": "정규직",
-  "summary": "[(주)두루픽스] AI 2D애니메이션 제작 두루픽스는 2005년에 설립된 콘텐츠 제작 전문기업으로, 현재 10명의 임직원이 함께하고 있는 중소기업입니다. 서울 금천구에 본사를 두고 있으며, 애니메이션·웹툰 기획 및 제작을 중심으로 건축모형 제작과 3D 설계 등 다양한 분야의 사업을 수행하고 있습니다. 포지션 및 자격요건 담당업무 - 애니메이션 제작 업무 : AI를 활용한 2D 애니메이션 제…",
-  "tools": [
-   "Seedance",
-   "Kling",
-   "Nano Banana",
-   "Midjourney"
-  ],
-  "deadline": "2026-12-05",
-  "salary": "연 2,600만원",
-  "avg_salary": 4202,
-  "avg_salary_src": "사람인 기업정보",
-  "employees": null,
-  "jp_rating": 2.7,
-  "jp_reviews": 15,
-  "jp_url": "https://www.jobplanet.co.kr/companies/194123/reviews",
-  "co_size": "중소기업",
-  "revenue": 262048,
-  "revenue_year": "2024",
-  "revenue_growth": 9.2,
-  "revenue_trend": "up",
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-07T15:31:03+09:00",
@@ -2378,7 +2322,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-10-07T11:43:38+09:00",
-  "last_seen": "2026-11-29T12:12:02+09:00"
+  "last_seen": "2026-11-29T23:29:32+09:00"
  },
  {
   "source": "saramin",
@@ -2438,32 +2382,5 @@
   "rv": 4,
   "first_seen": "2026-10-07T11:32:04+09:00",
   "last_seen": "2026-11-29T12:12:02+09:00"
- },
- {
-  "source": "jobkorea",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50045693",
-  "title": "[Blue Garage] AI Artist / AI Content Creator",
-  "company": "㈜블루개러지(Blue Garage corporation)",
-  "location": "서울 강동구 성안로 7-13 (성내동, 광채빌딩) 2층 Blue Garage",
-  "employment": "정규직",
-  "summary": "NOW HIRING · AI 사업실 AI Artist / AI Content Creator Generative AI Visual & Video Content 생성형 AI로 AI 아티스트의 비주얼과 세계관을 영상·이미지 콘텐츠로 구현할 크리에이터를 찾습니다. 근무지역 서울 고용형태 정규직 경력 경력 무관 소속 AI 사업실 ABOUT BLUE GARAGE Blue Garage는 JYP Ente…",
-  "tools": [],
-  "deadline": "상시",
-  "salary": "",
-  "avg_salary": 8614,
-  "avg_salary_src": "사람인 기업정보",
-  "employees": 95,
-  "jp_rating": null,
-  "jp_reviews": null,
-  "jp_url": "",
-  "co_size": "중소기업",
-  "revenue": 12235494,
-  "revenue_year": "2025",
-  "revenue_growth": 34.9,
-  "revenue_trend": "up",
-  "kind": "job",
-  "rv": 9,
-  "first_seen": "2026-10-07T10:57:32+09:00",
-  "last_seen": "2026-11-22T22:32:53+09:00"
  }
 ]
