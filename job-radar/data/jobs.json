@@ -1,5 +1,115 @@
 [
  {
+  "source": "mediajob",
+  "url": "https://www.mediajob.co.kr/recruit/recruit.htm?cmd=view&rec_idx=327251",
+  "title": "보도제작팀 탐사PD 경력(계약직) 채용",
+  "company": "JTBC미디어텍",
+  "location": "서울 마포구 상암산로",
+  "employment": "계약직",
+  "summary": "[JTBC미디어텍] 보도제작팀 탐사PD 경력(계약직) 채용 조직소개 JTBC미디어텍은 JTBC의 보도제작, 방송기술, 영상디자인 등 방송 제작 전반을 담당하는 미디어 전문기업입니다. 안정적인 방송 제작과 송출을 위한 전문 인력과 기술력을 갖추고 있으며, 최근에는 OTT 콘텐츠 제작까지 사업 영역을 확대하고 있습니다. 변화하는 미디어 환경에 발맞춰 방송 제작과 기술 분야의 전문성을 지속적으로…",
+  "tools": [],
+  "deadline": "2026-12-31",
+  "salary": "",
+  "avg_salary": null,
+  "avg_salary_src": "",
+  "employees": null,
+  "jp_rating": null,
+  "jp_reviews": null,
+  "jp_url": "",
+  "co_size": "",
+  "revenue": null,
+  "revenue_year": "",
+  "revenue_growth": null,
+  "revenue_trend": "",
+  "kind": "job",
+  "rv": 9,
+  "first_seen": "2026-12-05T23:38:47+09:00",
+  "last_seen": "2026-12-05T23:38:47+09:00"
+ },
+ {
+  "source": "albamon",
+  "url": "https://www.albamon.com/jobs/detail/120646403",
+  "title": "[재택] ai 영상 프로듀서 구인",
+  "company": "㈜해주세요컴퍼니",
+  "location": "",
+  "employment": "파트타임, 계약직",
+  "summary": "(주)해주세요컴퍼니에서 채용을 진행합니다. 업직종:그래픽·영상·편집디자인,동영상촬영·편집 근무기간:1년이상",
+  "tools": [],
+  "deadline": "2026-12-25",
+  "salary": "",
+  "avg_salary": null,
+  "avg_salary_src": "",
+  "employees": null,
+  "jp_rating": null,
+  "jp_reviews": null,
+  "jp_url": "",
+  "co_size": "",
+  "revenue": null,
+  "revenue_year": "",
+  "revenue_growth": null,
+  "revenue_trend": "",
+  "kind": "gig",
+  "rv": 9,
+  "first_seen": "2026-12-05T23:38:47+09:00",
+  "last_seen": "2026-12-05T23:38:47+09:00"
+ },
+ {
+  "source": "linkedin",
+  "url": "https://www.linkedin.com/jobs/view/4489354581",
+  "title": "Content Development Producer",
+  "company": "DramaWave",
+  "location": "서울, 대한민국",
+  "employment": "",
+  "summary": "About the Role We are seeking an experienced Content Development Producer to identify, evaluate, and develop high-potential Korean drama and film projects for global audiences. Our company operates as both an investor a…",
+  "tools": [],
+  "deadline": null,
+  "salary": "",
+  "avg_salary": null,
+  "avg_salary_src": "",
+  "employees": null,
+  "jp_rating": null,
+  "jp_reviews": null,
+  "jp_url": "",
+  "co_size": "",
+  "revenue": null,
+  "revenue_year": "",
+  "revenue_growth": null,
+  "revenue_trend": "",
+  "kind": "job",
+  "rv": 9,
+  "first_seen": "2026-12-05T23:38:47+09:00",
+  "last_seen": "2026-12-05T23:38:47+09:00"
+ },
+ {
+  "source": "linkedin",
+  "url": "https://www.linkedin.com/jobs/view/4491282333",
+  "title": "Unreal Artist (Automotive)",
+  "company": "ALTEN Korea",
+  "location": "송도국제도시",
+  "employment": "",
+  "summary": "[ALTEN Introduction] ALTEN GROUP ALTEN GROUP은 1988년 프랑스에서 설립된 R&D 및 기술 정보 시스템 분야의 세계적인 선도 기업으로 전세계 30개국에 진출하여 다양한 산업 분야의 글로벌 기업들과 프로젝트를 진행하고 세계적인 입지를 확고히 다진 글로벌 기업입니다. ALTEN KOREA 알텐코리아(ALTEN Korea)는 1988년 프랑스에서 설립된 글로벌…",
+  "tools": [
+   "ComfyUI"
+  ],
+  "deadline": null,
+  "salary": "",
+  "avg_salary": null,
+  "avg_salary_src": "",
+  "employees": null,
+  "jp_rating": null,
+  "jp_reviews": null,
+  "jp_url": "",
+  "co_size": "",
+  "revenue": null,
+  "revenue_year": "",
+  "revenue_growth": null,
+  "revenue_trend": "",
+  "kind": "job",
+  "rv": 9,
+  "first_seen": "2026-12-05T23:38:47+09:00",
+  "last_seen": "2026-12-05T23:38:47+09:00"
+ },
+ {
   "source": "albamon",
   "url": "https://www.albamon.com/jobs/detail/120614886",
   "title": "첨단정보시스템 주식회사 (재택가능) AI 능숙하시고 디자인 or 영상제작 하실수 있는 분",
@@ -24,7 +134,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-12-04T15:14:46+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "jumpit",
@@ -78,7 +188,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-03T02:47:15+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "mediajob",
@@ -107,7 +217,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-03T02:47:15+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "remember",
@@ -218,7 +328,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-01T20:09:25+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "incruit",
@@ -245,7 +355,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-01T20:09:25+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "albamon",
@@ -272,7 +382,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-12-01T20:09:25+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "albamon",
@@ -299,7 +409,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-12-01T20:09:25+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "incruit",
@@ -326,7 +436,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-01T02:19:35+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "albamon",
@@ -436,7 +546,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-29T12:12:02+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "albamon",
@@ -463,7 +573,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-27T00:39:12+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "albamon",
@@ -517,7 +627,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-25T01:13:26+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "incruit",
@@ -544,7 +654,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-24T15:20:15+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "linkedin",
@@ -576,7 +686,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-23T12:02:07+09:00",
-  "last_seen": "2026-12-03T02:47:15+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "albamon",
@@ -603,7 +713,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-22T22:32:53+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "wanted",
@@ -659,7 +769,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-20T23:17:30+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "mediajob",
@@ -686,7 +796,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-15T21:55:25+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "wanted",
@@ -810,33 +920,6 @@
   "last_seen": "2026-12-01T02:19:35+09:00"
  },
  {
-  "source": "incruit",
-  "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2611130001351",
-  "title": "SNS 영상 제작.촬영,편집등 AI 영상 가능자",
-  "company": "부자테이프",
-  "location": "인천광역시 동구",
-  "employment": "정규직",
-  "summary": "부자테이프 경력: 경력무관 학력: 고졸 고용형태: 정규직 접수기간: 2026.11.13 ~ 2026.12.31 이 공고의 다양한 정보가 궁금하세요? 상세한 공고 내용과 합격 비법 등 다양한 취업자료를 보시려면 위의 버튼을 클릭하세요! 실시간 취업정보 인크루트에서 진행중인 채용공고 입니다.",
-  "tools": [],
-  "deadline": "2026-12-31",
-  "salary": "",
-  "avg_salary": 2987,
-  "avg_salary_src": "사람인 기업정보",
-  "employees": null,
-  "jp_rating": null,
-  "jp_reviews": null,
-  "jp_url": "",
-  "co_size": "중소기업",
-  "revenue": 495459,
-  "revenue_year": "2024",
-  "revenue_growth": -3.9,
-  "revenue_trend": "flat",
-  "kind": "job",
-  "rv": 9,
-  "first_seen": "2026-11-13T22:22:05+09:00",
-  "last_seen": "2026-11-28T23:27:28+09:00"
- },
- {
   "source": "editmon",
   "url": "https://editmon.com/work/employ_detail.html?no=15837",
   "title": "가온벤처스 회사 유튜브 영상 관련 업무",
@@ -892,7 +975,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-10T22:42:22+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "jobkorea",
@@ -919,7 +1002,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-10T22:42:22+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "mediajob",
@@ -946,7 +1029,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-10T22:42:22+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "jobkorea",
@@ -973,7 +1056,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "jobkorea",
@@ -1000,7 +1083,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "jobkorea",
@@ -1027,7 +1110,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "jobkorea",
@@ -1054,7 +1137,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "jobkorea",
@@ -1081,7 +1164,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "wanted",
@@ -1203,7 +1286,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-22T19:30:53+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "mediajob",
@@ -1267,7 +1350,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-10-22T09:51:28+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "jobkorea",
@@ -1294,7 +1377,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-10-20T10:12:56+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "wanted",
@@ -1410,7 +1493,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-19T20:08:05+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "jobkorea",
@@ -1440,7 +1523,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-10-19T20:08:05+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "saramin",
@@ -1467,7 +1550,7 @@
   "kind": "gig",
   "rv": 4,
   "first_seen": "2026-10-16T19:03:42+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "saramin",
@@ -1497,7 +1580,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-16T09:41:04+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "jobkorea",
@@ -1526,7 +1609,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-15T09:47:57+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "saramin",
@@ -1553,7 +1636,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-14T19:30:30+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "jobkorea",
@@ -1585,7 +1668,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-10-14T19:30:30+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "jobkorea",
@@ -1644,7 +1727,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-14T10:21:42+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "jobplanet",
@@ -1701,7 +1784,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-13T12:08:45+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "jobplanet",
@@ -1757,7 +1840,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-12T19:55:22+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "jobkorea",
@@ -1786,7 +1869,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-11T10:12:29+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "wanted",
@@ -1884,7 +1967,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-10-09T11:31:15+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "jobkorea",
@@ -1916,7 +1999,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-07T15:31:03+09:00",
-  "last_seen": "2026-12-05T12:46:56+09:00"
+  "last_seen": "2026-12-05T23:38:47+09:00"
  },
  {
   "source": "saramin",
@@ -1950,33 +2033,6 @@
   "rv": 4,
   "first_seen": "2026-10-07T15:31:03+09:00",
   "last_seen": "2026-11-30T12:40:13+09:00"
- },
- {
-  "source": "saramin",
-  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55151858",
-  "title": "AI 영상 제작의 새로운 기준을 함께 만들 크리에이터를 찾습니다",
-  "company": "(주)줄라이하우스",
-  "location": "서울 용산구",
-  "employment": "정규직",
-  "summary": "채용공고 상세 찹스틱 스튜디오는 영화 <추격자>, <범죄도시> 등에 제작, 투자한 정의 석 대표를 중심으로 설립된 한국 콘텐츠 기반 AI 전문 기업 (주)줄라이하우스의 AI 영상 제작 메인 프로덕션입니다. 찹스틱 스튜디오는 줄라이하우스의 상업영화 제작 노하우와 생성형 AI 기술을 결합해 FULL AI 장편영화, 드라마, 뮤직비디오, 광고 영상 등 완성도 높은 AI 영상 콘텐츠를 제작합니다.…",
-  "tools": [],
-  "deadline": "상시",
-  "salary": "",
-  "avg_salary": 6111,
-  "avg_salary_src": "사람인 기업정보",
-  "employees": null,
-  "jp_rating": null,
-  "jp_reviews": null,
-  "jp_url": "",
-  "co_size": "중소기업",
-  "revenue": null,
-  "revenue_year": "",
-  "revenue_growth": null,
-  "revenue_trend": "",
-  "kind": "job",
-  "rv": 4,
-  "first_seen": "2026-10-07T15:31:03+09:00",
-  "last_seen": "2026-11-28T23:27:28+09:00"
  },
  {
   "source": "jobplanet",
