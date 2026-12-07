@@ -1,14 +1,68 @@
 [
  {
-  "source": "mediajob",
-  "url": "https://www.mediajob.co.kr/recruit/recruit.htm?cmd=view&rec_idx=327251",
-  "title": "보도제작팀 탐사PD 경력(계약직) 채용",
-  "company": "JTBC미디어텍",
-  "location": "서울 마포구 상암산로",
-  "employment": "계약직",
-  "summary": "[JTBC미디어텍] 보도제작팀 탐사PD 경력(계약직) 채용 조직소개 JTBC미디어텍은 JTBC의 보도제작, 방송기술, 영상디자인 등 방송 제작 전반을 담당하는 미디어 전문기업입니다. 안정적인 방송 제작과 송출을 위한 전문 인력과 기술력을 갖추고 있으며, 최근에는 OTT 콘텐츠 제작까지 사업 영역을 확대하고 있습니다. 변화하는 미디어 환경에 발맞춰 방송 제작과 기술 분야의 전문성을 지속적으로…",
+  "source": "albamon",
+  "url": "https://www.albamon.com/jobs/detail/120670884",
+  "title": "AI 드라마,영화 영상 제작 경력자 모집",
+  "company": "주식회사 다올페이먼츠",
+  "location": "인천 서해구",
+  "employment": "파트타임, 정규직",
+  "summary": "주식회사 다올페이먼츠에서 채용을 진행합니다. 업직종:미디어 기타,동영상촬영·편집,사진촬영·편집 근무기간:1년이상 복리후생:국민연금,고용보험,산재보험,건강보험,연차,월차,퇴직금,중식 제공",
   "tools": [],
-  "deadline": "2026-12-31",
+  "deadline": "2026-12-20",
+  "salary": "연 3,600만원",
+  "avg_salary": null,
+  "avg_salary_src": "",
+  "employees": null,
+  "jp_rating": null,
+  "jp_reviews": null,
+  "jp_url": "",
+  "co_size": "",
+  "revenue": null,
+  "revenue_year": "",
+  "revenue_growth": null,
+  "revenue_trend": "",
+  "kind": "gig",
+  "rv": 9,
+  "first_seen": "2026-12-07T12:45:59+09:00",
+  "last_seen": "2026-12-07T12:45:59+09:00"
+ },
+ {
+  "source": "albamon",
+  "url": "https://www.albamon.com/jobs/detail/120670839",
+  "title": "AI 드라마,영화 영상 제작 경력자 모집",
+  "company": "주식회사 다올페이먼츠",
+  "location": "인천 서해구",
+  "employment": "파트타임, 정규직",
+  "summary": "주식회사 다올페이먼츠에서 채용을 진행합니다. 업직종:미디어 기타,동영상촬영·편집,사진촬영·편집 근무기간:1년이상 복리후생:국민연금,고용보험,산재보험,건강보험,연차,월차,퇴직금,중식 제공",
+  "tools": [],
+  "deadline": "2026-12-20",
+  "salary": "연 3,600만원",
+  "avg_salary": null,
+  "avg_salary_src": "",
+  "employees": null,
+  "jp_rating": null,
+  "jp_reviews": null,
+  "jp_url": "",
+  "co_size": "",
+  "revenue": null,
+  "revenue_year": "",
+  "revenue_growth": null,
+  "revenue_trend": "",
+  "kind": "gig",
+  "rv": 9,
+  "first_seen": "2026-12-07T12:45:59+09:00",
+  "last_seen": "2026-12-07T12:45:59+09:00"
+ },
+ {
+  "source": "linkedin",
+  "url": "https://www.linkedin.com/jobs/view/4489354581",
+  "title": "Content Development Producer",
+  "company": "DramaWave",
+  "location": "서울, 대한민국",
+  "employment": "",
+  "summary": "About the Role We are seeking an experienced Content Development Producer to identify, evaluate, and develop high-potential Korean drama and film projects for global audiences. Our company operates as both an investor a…",
+  "tools": [],
+  "deadline": null,
   "salary": "",
   "avg_salary": null,
   "avg_salary_src": "",
@@ -23,8 +77,37 @@
   "revenue_trend": "",
   "kind": "job",
   "rv": 9,
-  "first_seen": "2026-12-06T23:38:27+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "first_seen": "2026-12-07T12:45:59+09:00",
+  "last_seen": "2026-12-07T12:45:59+09:00"
+ },
+ {
+  "source": "linkedin",
+  "url": "https://www.linkedin.com/jobs/view/4491282333",
+  "title": "Unreal Artist (Automotive)",
+  "company": "ALTEN Korea",
+  "location": "송도국제도시",
+  "employment": "",
+  "summary": "[ALTEN Introduction] ALTEN GROUP ALTEN GROUP은 1988년 프랑스에서 설립된 R&D 및 기술 정보 시스템 분야의 세계적인 선도 기업으로 전세계 30개국에 진출하여 다양한 산업 분야의 글로벌 기업들과 프로젝트를 진행하고 세계적인 입지를 확고히 다진 글로벌 기업입니다. ALTEN KOREA 알텐코리아(ALTEN Korea)는 1988년 프랑스에서 설립된 글로벌…",
+  "tools": [
+   "ComfyUI"
+  ],
+  "deadline": null,
+  "salary": "",
+  "avg_salary": null,
+  "avg_salary_src": "",
+  "employees": null,
+  "jp_rating": null,
+  "jp_reviews": null,
+  "jp_url": "",
+  "co_size": "",
+  "revenue": null,
+  "revenue_year": "",
+  "revenue_growth": null,
+  "revenue_trend": "",
+  "kind": "job",
+  "rv": 9,
+  "first_seen": "2026-12-07T12:45:59+09:00",
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "albamon",
@@ -51,7 +134,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-12-05T23:38:47+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "albamon",
@@ -78,7 +161,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-12-04T15:14:46+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "jumpit",
@@ -132,7 +215,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-03T02:47:15+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "mediajob",
@@ -161,7 +244,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-03T02:47:15+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "remember",
@@ -245,7 +328,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-12-02T09:12:19+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "incruit",
@@ -272,7 +355,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-01T20:09:25+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "incruit",
@@ -299,34 +382,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-01T20:09:25+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
- },
- {
-  "source": "albamon",
-  "url": "https://www.albamon.com/jobs/detail/120557996",
-  "title": "포널스 (워라밸보장) AI와 함께 성장하는 영상 촬영편집자 모집",
-  "company": "포널스",
-  "location": "서울 강북구",
-  "employment": "아르바이트",
-  "summary": "포널스 출판사에서 채용을 진행합니다. 업직종:동영상촬영·편집 근무기간:6개월~1년 복리후생:국민연금,고용보험,산재보험,건강보험,연차 우대조건:컴퓨터활용가능,인근거주우대,대학재학생우대,대학휴학생우대",
-  "tools": [],
-  "deadline": "2026-12-06",
-  "salary": "연 3,500만원",
-  "avg_salary": null,
-  "avg_salary_src": "",
-  "employees": null,
-  "jp_rating": null,
-  "jp_reviews": null,
-  "jp_url": "",
-  "co_size": "",
-  "revenue": null,
-  "revenue_year": "",
-  "revenue_growth": null,
-  "revenue_trend": "",
-  "kind": "gig",
-  "rv": 9,
-  "first_seen": "2026-12-01T20:09:25+09:00",
-  "last_seen": "2026-12-05T23:38:47+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "incruit",
@@ -353,7 +409,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-01T02:19:35+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "albamon",
@@ -463,7 +519,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-29T12:12:02+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "albamon",
@@ -490,7 +546,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-27T00:39:12+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "incruit",
@@ -517,7 +573,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-25T01:13:26+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "incruit",
@@ -544,7 +600,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-24T15:20:15+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "linkedin",
@@ -576,7 +632,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-23T12:02:07+09:00",
-  "last_seen": "2026-12-06T12:26:37+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "albamon",
@@ -603,7 +659,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-22T22:32:53+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "wanted",
@@ -659,7 +715,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-20T23:17:30+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "mediajob",
@@ -686,7 +742,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-15T21:55:25+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "wanted",
@@ -865,7 +921,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-10T22:42:22+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "jobkorea",
@@ -892,7 +948,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-10T22:42:22+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "mediajob",
@@ -919,7 +975,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-10T22:42:22+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "jobkorea",
@@ -946,7 +1002,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "jobkorea",
@@ -973,7 +1029,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "jobkorea",
@@ -1000,7 +1056,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "jobkorea",
@@ -1027,7 +1083,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "jobkorea",
@@ -1054,7 +1110,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "wanted",
@@ -1140,41 +1196,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-22T19:30:53+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
- },
- {
-  "source": "mediajob",
-  "url": "https://www.mediajob.co.kr/recruit/recruit.htm?cmd=view&rec_idx=326577",
-  "title": "AI 영상 제작자 채용",
-  "company": "㈜더앤트",
-  "location": "",
-  "employment": "정규직",
-  "summary": "자체 확보 ​및 ​개발한 ​콘텐츠 IP(원작 ​기반 및 오리지널)를 영상으로 ​확장합니다. ​인터랙티브 무비 ​게임 컷씬, 트레일러, ​홍보 영상, ​AI ​드라마 등 ​다양한 ​프로젝트에서 ​연출 방향에 맞춰 ​컷을 ​생성·선별·다듬는 실무를 담당할 ​영상제작자를 ​채용합니다. | ​회사 소개 (주)더앤트(앤트스튜디오)는 웹툰·콘텐츠 ​IP를 제작하는 ​스튜디오로, ​코스닥 상장사 ​디앤…",
-  "tools": [
-   "Higgsfield",
-   "Kling",
-   "Midjourney",
-   "Runway",
-   "Veo",
-   "Sora"
-  ],
-  "deadline": null,
-  "salary": "",
-  "avg_salary": 4267,
-  "avg_salary_src": "사람인 기업정보",
-  "employees": null,
-  "jp_rating": 2.8,
-  "jp_reviews": 58,
-  "jp_url": "https://www.jobplanet.co.kr/companies/376383/reviews",
-  "co_size": "중소기업",
-  "revenue": 538651,
-  "revenue_year": "2025",
-  "revenue_growth": -21.0,
-  "revenue_trend": "down",
-  "kind": "job",
-  "rv": 9,
-  "first_seen": "2026-10-22T19:30:53+09:00",
-  "last_seen": "2026-11-30T12:40:13+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "jobkorea",
@@ -1204,7 +1226,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-10-22T09:51:28+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "jobkorea",
@@ -1231,7 +1253,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-10-20T10:12:56+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "wanted",
@@ -1347,7 +1369,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-19T20:08:05+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "jobkorea",
@@ -1377,7 +1399,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-10-19T20:08:05+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "saramin",
@@ -1404,7 +1426,7 @@
   "kind": "gig",
   "rv": 4,
   "first_seen": "2026-10-16T19:03:42+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "saramin",
@@ -1434,7 +1456,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-16T09:41:04+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "jobkorea",
@@ -1463,7 +1485,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-15T09:47:57+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "saramin",
@@ -1490,7 +1512,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-14T19:30:30+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "jobkorea",
@@ -1522,39 +1544,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-10-14T19:30:30+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
- },
- {
-  "source": "jobkorea",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50168687",
-  "title": "AI 콘텐츠 제작 크리에이터 채용 (영상 기획·제작)",
-  "company": "메가콘텐츠㈜",
-  "location": "인천 부평구 부평대로 293 (청천동, 부평테크시티) 1018호",
-  "employment": "정규직",
-  "summary": "메가콘텐츠㈜ AI 콘텐츠 제작 크리에이터 채용 (영상 기획·제작) 메가콘텐츠㈜는 2025년에 설립된 회사로 매출액 5억이상 (26년) 사원수 5명 규모의 중소기업입니다. 인천 부평구 부평대로 293 (청천동, 부평테크시티)에 위치하고 있으며, AI 애니메이션 제작, 콘텐츠 배급 사업을 하고 있습니다. 포지션 및 자격요건 AI 콘텐츠 제작자 ( ○명 ) [담당업무] · 생성형 AI 툴을 활용…",
-  "tools": [
-   "Midjourney",
-   "Runway",
-   "Sora",
-   "ElevenLabs"
-  ],
-  "deadline": "상시",
-  "salary": "",
-  "avg_salary": null,
-  "avg_salary_src": "",
-  "employees": null,
-  "jp_rating": null,
-  "jp_reviews": null,
-  "jp_url": "https://www.jobplanet.co.kr/companies/546078/reviews",
-  "co_size": "중소기업",
-  "revenue": 266344,
-  "revenue_year": "2025",
-  "revenue_growth": 1.0,
-  "revenue_trend": "flat",
-  "kind": "job",
-  "rv": 9,
-  "first_seen": "2026-10-14T19:30:30+09:00",
-  "last_seen": "2026-11-30T12:40:13+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "jobkorea",
@@ -1581,7 +1571,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-14T10:21:42+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "jobplanet",
@@ -1638,7 +1628,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-13T12:08:45+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "jobplanet",
@@ -1694,7 +1684,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-12T19:55:22+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "jobkorea",
@@ -1723,7 +1713,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-11T10:12:29+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "wanted",
@@ -1821,40 +1811,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-10-09T11:31:15+09:00",
-  "last_seen": "2026-12-06T23:38:27+09:00"
- },
- {
-  "source": "saramin",
-  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55174764",
-  "title": "AI 영상 / 미디어아트 콘텐츠 크리에이터",
-  "company": "주식회사 원디에스비",
-  "location": "서울 마포구",
-  "employment": "계약직",
-  "summary": "채용공고 상세 AI 영상 / 미디어아트 콘텐츠 크리에이터 모집분야 AI 애니메이션 & 미디어아트 크리에이터 📋 주요업무 • Higgsfield, Seedance 등 AI 이미지·영상 생성 툴을 활용한 콘텐츠 제작 • AI 기반 이미지·영상 생성, 프롬프트 설계 및 레퍼런스를 활용한 결과물 제작 • 생성된 AI 이미지·영상의 편집, 보정, 합성 등 후반 작업 (Adobe After Effec…",
-  "tools": [
-   "Higgsfield",
-   "Seedance",
-   "Kling",
-   "Midjourney",
-   "Runway"
-  ],
-  "deadline": "상시",
-  "salary": "",
-  "avg_salary": 5474,
-  "avg_salary_src": "사람인 기업정보",
-  "employees": null,
-  "jp_rating": null,
-  "jp_reviews": null,
-  "jp_url": "",
-  "co_size": "중소기업",
-  "revenue": 76145,
-  "revenue_year": "2025",
-  "revenue_growth": -37.7,
-  "revenue_trend": "down",
-  "kind": "job",
-  "rv": 4,
-  "first_seen": "2026-10-07T15:31:03+09:00",
-  "last_seen": "2026-11-30T12:40:13+09:00"
+  "last_seen": "2026-12-07T12:45:59+09:00"
  },
  {
   "source": "jobplanet",
