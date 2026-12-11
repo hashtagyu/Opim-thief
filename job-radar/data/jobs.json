@@ -1,32 +1,84 @@
 [
  {
-  "source": "mediajob",
-  "url": "https://www.mediajob.co.kr/recruit/recruit.htm?cmd=view&rec_idx=327361",
-  "title": "[피버즈] 대기업 콘텐츠 제작 PD 님을 모집합니다.",
-  "company": "피버즈",
-  "location": "서울 서초구 반포대로22길 35",
-  "employment": "정규직",
-  "summary": "[피버즈] 대기업 콘텐츠 제작 PD님을 모집합니다. 피버즈(Feverz)는 열정적인 사람들이 모여, 사람들이 열광하는 콘텐츠를 만들고, 이를 열병처럼 퍼트리는 콘텐츠 제작사입니다. 피버즈는 `Light Your Fire`라는 미션 아래, 시청자의 삶에 원동력을 더하는 콘텐츠를 창작합니다. 저희와 함께 뜨겁게 타오를 역량 있는 PD님을 기다립니다. ■ 포지션 및 자격요건 - 영상 PD(1명)…",
-  "tools": [
-   "Higgsfield"
-  ],
+  "source": "remember",
+  "url": "https://career.rememberapp.co.kr/job/posting/360721",
+  "title": "의료영상 진단 AI 개발",
+  "company": "(주)우리엔",
+  "location": "경기도 화성시",
+  "employment": "",
+  "summary": "① 의료영상 AI 모델 기획 및 개발 • DR, Dental 및 CT 영상의 임상 요구 분석 • 개발 대상, 라벨링 기준 및 성능 목표 정의 • 진단 지원 알고리즘 개발 ② 데이터 구축 및 관리 • 의료영상 데이터 수집, 정제 및 전처리 • 데이터셋 품질 관리 및 버전 관리 ③ 의료영상 AI 모델 성능 평가 • 평가 지표 및 시험 방법 설계 • 오검출·미검출 및 조건별 성능 분석 ④ 최적화…",
+  "tools": [],
   "deadline": null,
   "salary": "",
-  "avg_salary": 3934,
+  "avg_salary": 6820,
   "avg_salary_src": "사람인 기업정보",
   "employees": null,
   "jp_rating": null,
   "jp_reviews": null,
-  "jp_url": "https://www.jobplanet.co.kr/companies/546074/reviews",
-  "co_size": "중소기업",
-  "revenue": 54798,
-  "revenue_year": "2025",
-  "revenue_growth": -4.3,
-  "revenue_trend": "flat",
+  "jp_url": "",
+  "co_size": "중견기업",
+  "revenue": null,
+  "revenue_year": "",
+  "revenue_growth": null,
+  "revenue_trend": "",
   "kind": "job",
   "rv": 9,
-  "first_seen": "2026-12-10T19:44:37+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "first_seen": "2026-12-11T20:44:55+09:00",
+  "last_seen": "2026-12-11T20:44:55+09:00"
+ },
+ {
+  "source": "remember",
+  "url": "https://career.rememberapp.co.kr/job/posting/360642",
+  "title": "AI 영상 콘텐츠 크리에이터 (기획·제작)",
+  "company": "(주)마이다스아이티",
+  "location": "경기도 성남시 분당구",
+  "employment": "",
+  "summary": "• 브랜드 및 제품·솔루션 홍보 영상의 콘셉트, 대본·스토리보드 기획 • 생성형 AI를 활용한 이미지·영상 제작 및 편집·모션그래픽 등 후반 작업 • 새로운 AI 기술과 표현 방식의 연구·실험을 통한 제작 품질 및 효율 개선 • 영상 콘텐츠 기획·제작 관련 경력 3년 이상 또는 이에 준하는 프로젝트 경험을 보유하신 분 • 콘셉트 제안과 대본·스토리보드 구성부터 제작·최종 편집까지, 영상 한…",
+  "tools": [],
+  "deadline": "2026-12-20",
+  "salary": "연 4,500만원",
+  "avg_salary": 8790,
+  "avg_salary_src": "사람인 기업정보",
+  "employees": null,
+  "jp_rating": 3.2,
+  "jp_reviews": 673,
+  "jp_url": "https://www.jobplanet.co.kr/companies/78090/reviews",
+  "co_size": "",
+  "revenue": null,
+  "revenue_year": "",
+  "revenue_growth": null,
+  "revenue_trend": "",
+  "kind": "job",
+  "rv": 9,
+  "first_seen": "2026-12-11T20:44:55+09:00",
+  "last_seen": "2026-12-11T20:44:55+09:00"
+ },
+ {
+  "source": "remember",
+  "url": "https://career.rememberapp.co.kr/job/posting/360543",
+  "title": "[클리프] 여성향 AI 드라마 콘텐츠 팀리드 (경력 3년 이상)",
+  "company": "(주)네티",
+  "location": "서울특별시 강남구",
+  "employment": "",
+  "summary": "- 작가 발굴·제안: 유튜브·SNS·웹소설·웹툰 플랫폼과 커뮤니티에서 AI 드라마 작가와 작가 후보를 찾고, 직접 연락해 클리프 입점과 제작 지원을 제안합니다. - 작가·작품 관리: 입점 작가의 연재 일정과 작품 방향을 함께 챙기고, 회차 반응과 성과를 보고 다음 시즌이나 후속작을 제안합니다. 필요하면 전속 계약을 제안하고 전속 작가를 관리합니다. - 작가 커뮤니티 운영: 작가 오픈채팅방…",
+  "tools": [],
+  "deadline": null,
+  "salary": "",
+  "avg_salary": null,
+  "avg_salary_src": "",
+  "employees": null,
+  "jp_rating": null,
+  "jp_reviews": null,
+  "jp_url": "",
+  "co_size": "",
+  "revenue": null,
+  "revenue_year": "",
+  "revenue_growth": null,
+  "revenue_trend": "",
+  "kind": "job",
+  "rv": 9,
+  "first_seen": "2026-12-11T20:44:55+09:00",
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "mediajob",
@@ -53,7 +105,36 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-10T19:44:37+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "last_seen": "2026-12-11T20:44:55+09:00"
+ },
+ {
+  "source": "mediajob",
+  "url": "https://www.mediajob.co.kr/recruit/recruit.htm?cmd=view&rec_idx=327361",
+  "title": "[피버즈] 대기업 콘텐츠 제작 PD 님을 모집합니다.",
+  "company": "피버즈",
+  "location": "서울 서초구 반포대로22길 35",
+  "employment": "정규직",
+  "summary": "[피버즈] 대기업 콘텐츠 제작 PD님을 모집합니다. 피버즈(Feverz)는 열정적인 사람들이 모여, 사람들이 열광하는 콘텐츠를 만들고, 이를 열병처럼 퍼트리는 콘텐츠 제작사입니다. 피버즈는 `Light Your Fire`라는 미션 아래, 시청자의 삶에 원동력을 더하는 콘텐츠를 창작합니다. 저희와 함께 뜨겁게 타오를 역량 있는 PD님을 기다립니다. ■ 포지션 및 자격요건 - 영상 PD(1명)…",
+  "tools": [
+   "Higgsfield"
+  ],
+  "deadline": null,
+  "salary": "",
+  "avg_salary": 3934,
+  "avg_salary_src": "사람인 기업정보",
+  "employees": null,
+  "jp_rating": null,
+  "jp_reviews": null,
+  "jp_url": "https://www.jobplanet.co.kr/companies/546074/reviews",
+  "co_size": "중소기업",
+  "revenue": 54798,
+  "revenue_year": "2025",
+  "revenue_growth": -4.3,
+  "revenue_trend": "flat",
+  "kind": "job",
+  "rv": 9,
+  "first_seen": "2026-12-10T19:44:37+09:00",
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "albamon",
@@ -80,7 +161,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-12-10T19:44:37+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "albamon",
@@ -134,7 +215,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-12-08T16:50:44+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "remember",
@@ -242,7 +323,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-12-07T12:45:59+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "albamon",
@@ -269,7 +350,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-12-07T12:45:59+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "albamon",
@@ -297,33 +378,6 @@
   "rv": 9,
   "first_seen": "2026-12-05T23:38:47+09:00",
   "last_seen": "2026-12-10T04:18:43+09:00"
- },
- {
-  "source": "jumpit",
-  "url": "https://jumpit.saramin.co.kr/position/55744990",
-  "title": "영상AI 연구/개발(전문연구요원가능)",
-  "company": "베스텔라랩",
-  "location": "경기 안양시 동안구",
-  "employment": "정규직",
-  "summary": "• 자율주행차 솔루션 개발/사업 전문 기업 • 스마트시티 주차 솔루션 사업화 기업 • 독보적인 정밀 실내 내비게이션 기술로 자율주행차/스마트시티 산업 선도 • 세계 최초 차량용 실내 내비게이션 기술 상용화 • AI, IoT, 빅데이터 융복합 솔루션 제공 # 베스텔라랩이 더욱 궁금하시다면? └ www.vestellalab.com • 영상 데이터 기반 비전 AI 모델 개발 및 설정·분석 자동화…",
-  "tools": [],
-  "deadline": "2027-01-02",
-  "salary": "",
-  "avg_salary": 4855,
-  "avg_salary_src": "사람인 기업정보",
-  "employees": null,
-  "jp_rating": 1.6,
-  "jp_reviews": 14,
-  "jp_url": "https://www.jobplanet.co.kr/companies/391699/reviews",
-  "co_size": "중소기업",
-  "revenue": 632357,
-  "revenue_year": "2025",
-  "revenue_growth": 11.4,
-  "revenue_trend": "up",
-  "kind": "job",
-  "rv": 9,
-  "first_seen": "2026-12-04T06:45:46+09:00",
-  "last_seen": "2026-12-04T06:45:46+09:00"
  },
  {
   "source": "albamon",
@@ -377,7 +431,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-01T20:09:25+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "incruit",
@@ -431,36 +485,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-01T02:19:35+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
- },
- {
-  "source": "albamon",
-  "url": "https://www.albamon.com/jobs/detail/120552707",
-  "title": "스마일베이프 ai 영상 이미지 과외해주실분 힉스필드,인물제작",
-  "company": "스마일베이프",
-  "location": "경기 남양주시",
-  "employment": "아르바이트",
-  "summary": "스마일베이프에서 채용을 진행합니다. 업직종:마케팅·광고·홍보,웹·콘텐츠기획,프로그래머 근무기간:1년이상 우대조건:컴퓨터활용가능",
-  "tools": [
-   "Higgsfield"
-  ],
-  "deadline": "2026-12-20",
-  "salary": "",
-  "avg_salary": null,
-  "avg_salary_src": "",
-  "employees": null,
-  "jp_rating": null,
-  "jp_reviews": null,
-  "jp_url": "",
-  "co_size": "중소기업",
-  "revenue": null,
-  "revenue_year": "",
-  "revenue_growth": null,
-  "revenue_trend": "",
-  "kind": "gig",
-  "rv": 9,
-  "first_seen": "2026-12-01T02:19:35+09:00",
-  "last_seen": "2026-12-04T20:13:29+09:00"
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "wanted",
@@ -514,7 +539,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-29T12:12:02+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "albamon",
@@ -541,7 +566,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-27T00:39:12+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "incruit",
@@ -568,7 +593,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-24T15:20:15+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "linkedin",
@@ -627,7 +652,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-22T22:32:53+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "wanted",
@@ -683,7 +708,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-20T23:17:30+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "mediajob",
@@ -710,7 +735,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-15T21:55:25+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "wanted",
@@ -889,7 +914,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-10T22:42:22+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "jobkorea",
@@ -916,7 +941,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-10T22:42:22+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "mediajob",
@@ -970,7 +995,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "jobkorea",
@@ -997,7 +1022,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "jobkorea",
@@ -1024,7 +1049,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "jobkorea",
@@ -1051,7 +1076,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "jobkorea",
@@ -1137,7 +1162,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-22T19:30:53+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "jobkorea",
@@ -1167,7 +1192,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-10-22T09:51:28+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "jobkorea",
@@ -1194,7 +1219,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-10-20T10:12:56+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "wanted",
@@ -1310,7 +1335,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-19T20:08:05+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "jobkorea",
@@ -1340,7 +1365,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-10-19T20:08:05+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "saramin",
@@ -1367,7 +1392,7 @@
   "kind": "gig",
   "rv": 4,
   "first_seen": "2026-10-16T19:03:42+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "saramin",
@@ -1397,7 +1422,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-16T09:41:04+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "jobkorea",
@@ -1426,7 +1451,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-15T09:47:57+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "saramin",
@@ -1453,7 +1478,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-14T19:30:30+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "jobkorea",
@@ -1485,7 +1510,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-10-14T19:30:30+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "jobkorea",
@@ -1512,7 +1537,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-14T10:21:42+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "jobplanet",
@@ -1569,7 +1594,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-13T12:08:45+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "jobplanet",
@@ -1625,7 +1650,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-12T19:55:22+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "last_seen": "2026-12-11T20:44:55+09:00"
  },
  {
   "source": "wanted",
