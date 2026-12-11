@@ -1,38 +1,38 @@
 {
- "updated_at": "2026-12-11T20:44:55+09:00",
- "finished_at": "2026-12-11T21:10:36+09:00",
- "total": 63,
+ "updated_at": "2026-12-12T07:17:49+09:00",
+ "finished_at": "2026-12-12T07:42:56+09:00",
+ "total": 64,
  "salary": {
-  "todo": 7,
-  "checked": 7,
-  "found": 2
+  "todo": 1,
+  "checked": 1,
+  "found": 0
  },
  "jobplanet_rating": {
-  "todo": 51,
+  "todo": 53,
   "checked": 0,
   "found": 0
  },
  "company_info": {
-  "todo": 2,
-  "checked": 2
+  "todo": 0,
+  "checked": 0
  },
  "sites": {
   "saramin": {
    "label": "사람인",
    "ok": true,
-   "count": 6,
-   "found": 11903,
-   "excluded": 11897,
+   "count": 5,
+   "found": 13833,
+   "excluded": 13828,
    "new": 0,
-   "requests": 408,
+   "requests": 424,
    "error": null,
-   "checked_at": "2026-12-11T20:44:55+09:00",
-   "last_success": "2026-12-11T20:44:55+09:00",
+   "checked_at": "2026-12-12T07:17:49+09:00",
+   "last_success": "2026-12-12T07:17:49+09:00",
    "partial": true,
    "warnings": [
     "시간 예산 초과: 상세 일부 생략"
    ],
-   "seconds": 1503.7,
+   "seconds": 1502.2,
    "total": 6
   },
   "wanted": {
@@ -44,62 +44,62 @@
    "new": 0,
    "requests": 4,
    "error": "차단됨: HTTP 403",
-   "checked_at": "2026-12-11T20:44:55+09:00",
+   "checked_at": "2026-12-12T07:17:49+09:00",
    "blocked": true,
    "last_success": "2026-12-01T02:19:35+09:00",
    "warnings": [
     "프리랜서: blocked (HTTP 403)",
     "외주: blocked (HTTP 403)"
    ],
-   "seconds": 9.3,
+   "seconds": 10.7,
    "total": 12
   },
   "jobkorea": {
    "label": "잡코리아",
    "ok": true,
-   "count": 13,
-   "found": 7358,
-   "excluded": 7345,
+   "count": 11,
+   "found": 7391,
+   "excluded": 7380,
    "new": 0,
-   "requests": 558,
+   "requests": 571,
    "error": null,
-   "checked_at": "2026-12-11T20:44:55+09:00",
-   "last_success": "2026-12-11T20:44:55+09:00",
+   "checked_at": "2026-12-12T07:17:49+09:00",
+   "last_success": "2026-12-12T07:17:49+09:00",
    "partial": true,
    "warnings": [
     "시간 예산 초과: 상세 일부 생략"
    ],
    "seconds": 1501.2,
-   "total": 15
+   "total": 14
   },
   "jumpit": {
    "label": "점핏",
    "ok": true,
    "count": 0,
-   "found": 65,
-   "excluded": 65,
+   "found": 66,
+   "excluded": 66,
    "new": 0,
    "requests": 16,
    "error": null,
-   "checked_at": "2026-12-11T20:44:55+09:00",
-   "last_success": "2026-12-11T20:44:55+09:00",
+   "checked_at": "2026-12-12T07:17:49+09:00",
+   "last_success": "2026-12-12T07:17:49+09:00",
    "warnings": [],
-   "seconds": 42.5,
+   "seconds": 43.2,
    "total": 0
   },
   "incruit": {
    "label": "인크루트",
    "ok": true,
    "count": 3,
-   "found": 155,
-   "excluded": 152,
+   "found": 163,
+   "excluded": 160,
    "new": 0,
-   "requests": 17,
+   "requests": 21,
    "error": null,
-   "checked_at": "2026-12-11T20:44:55+09:00",
-   "last_success": "2026-12-11T20:44:55+09:00",
+   "checked_at": "2026-12-12T07:17:49+09:00",
+   "last_success": "2026-12-12T07:17:49+09:00",
    "warnings": [],
-   "seconds": 61.8,
+   "seconds": 70.5,
    "total": 4
   },
   "rocketpunch": {
@@ -111,7 +111,7 @@
    "new": 0,
    "requests": 3,
    "error": "차단됨: HTTP 403",
-   "checked_at": "2026-12-11T20:44:55+09:00",
+   "checked_at": "2026-12-12T07:17:49+09:00",
    "blocked": true,
    "last_success": "2026-11-04T11:39:02+09:00",
    "warnings": [
@@ -119,7 +119,7 @@
     "외주: blocked (HTTP 403)",
     "부업: blocked (HTTP 403)"
    ],
-   "seconds": 7.8,
+   "seconds": 8.4,
    "total": 0
   },
   "jobplanet": {
@@ -131,7 +131,7 @@
    "new": 0,
    "requests": 3,
    "error": "차단됨: HTTP 403",
-   "checked_at": "2026-12-11T20:44:55+09:00",
+   "checked_at": "2026-12-12T07:17:49+09:00",
    "blocked": true,
    "last_success": "2026-11-10T22:42:22+09:00",
    "warnings": [
@@ -139,7 +139,7 @@
     "외주: blocked (HTTP 403)",
     "부업: blocked (HTTP 403)"
    ],
-   "seconds": 6.9,
+   "seconds": 6.0,
    "total": 3
   },
   "remember": {
@@ -148,29 +148,29 @@
    "count": 3,
    "found": 75,
    "excluded": 72,
-   "new": 3,
+   "new": 0,
    "requests": 16,
    "error": null,
-   "checked_at": "2026-12-11T20:44:55+09:00",
-   "last_success": "2026-12-11T20:44:55+09:00",
+   "checked_at": "2026-12-12T07:17:49+09:00",
+   "last_success": "2026-12-12T07:17:49+09:00",
    "warnings": [],
-   "seconds": 38.2,
+   "seconds": 46.8,
    "total": 4
   },
   "mediajob": {
    "label": "미디어잡",
    "ok": true,
-   "count": 3,
-   "found": 30,
-   "excluded": 27,
-   "new": 0,
-   "requests": 24,
+   "count": 4,
+   "found": 28,
+   "excluded": 24,
+   "new": 2,
+   "requests": 20,
    "error": null,
-   "checked_at": "2026-12-11T20:44:55+09:00",
-   "last_success": "2026-12-11T20:44:55+09:00",
+   "checked_at": "2026-12-12T07:17:49+09:00",
+   "last_success": "2026-12-12T07:17:49+09:00",
    "warnings": [],
-   "seconds": 100.5,
-   "total": 6
+   "seconds": 89.5,
+   "total": 8
   },
   "superintern": {
    "label": "슈퍼인턴",
@@ -181,9 +181,9 @@
    "new": 0,
    "requests": 1,
    "error": "RuntimeError: 사이트 보안 인증서(SSL) 오류로 접속 불가",
-   "checked_at": "2026-12-11T20:44:55+09:00",
+   "checked_at": "2026-12-12T07:17:49+09:00",
    "warnings": [],
-   "seconds": 10.4,
+   "seconds": 11.5,
    "total": 0
   },
   "editmon": {
@@ -195,7 +195,7 @@
    "new": 0,
    "requests": 3,
    "error": "차단됨: HTTP 403",
-   "checked_at": "2026-12-11T20:44:55+09:00",
+   "checked_at": "2026-12-12T07:17:49+09:00",
    "blocked": true,
    "last_success": "2026-11-26T13:19:18+09:00",
    "warnings": [
@@ -203,22 +203,22 @@
     "2: blocked (HTTP 403)",
     "3: blocked (HTTP 403)"
    ],
-   "seconds": 8.8,
+   "seconds": 8.0,
    "total": 1
   },
   "albamon": {
    "label": "알바몬",
    "ok": true,
    "count": 8,
-   "found": 86,
-   "excluded": 78,
+   "found": 84,
+   "excluded": 76,
    "new": 0,
-   "requests": 17,
+   "requests": 15,
    "error": null,
-   "checked_at": "2026-12-11T20:44:55+09:00",
-   "last_success": "2026-12-11T20:44:55+09:00",
+   "checked_at": "2026-12-12T07:17:49+09:00",
+   "last_success": "2026-12-12T07:17:49+09:00",
    "warnings": [],
-   "seconds": 52.2,
+   "seconds": 44.2,
    "total": 11
   },
   "linkedin": {
@@ -228,18 +228,17 @@
    "found": 0,
    "excluded": 0,
    "new": 0,
-   "requests": 8,
+   "requests": 3,
    "error": "차단됨: HTTP 429",
-   "checked_at": "2026-12-11T20:44:55+09:00",
+   "checked_at": "2026-12-12T07:17:49+09:00",
    "blocked": true,
    "last_success": "2026-12-11T06:13:55+09:00",
    "warnings": [
     "freelance: blocked (HTTP 429)",
     "producer: blocked (HTTP 429)",
-    "AI video creator: blocked (HTTP 429)",
-    "Midjourney: blocked (HTTP 429)"
+    "AI artist: blocked (HTTP 429)"
    ],
-   "seconds": 21.8,
+   "seconds": 6.0,
    "total": 1
   }
  }
