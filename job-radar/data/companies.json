@@ -322,7 +322,7 @@
  "가온벤처스": {
   "avg_salary": null,
   "checked": "2026-12-10T19:44:37+09:00",
-  "co_checked": "2026-11-12T12:18:11+09:00",
+  "co_checked": "2026-12-12T20:57:12+09:00",
   "co_labels": [],
   "co_size": null,
   "co_v": 1,
@@ -2080,6 +2080,27 @@
   "src": "사람인",
   "v": 2
  },
+ "레드엠": {
+  "avg_salary": null,
+  "checked": "2026-12-12T20:57:12+09:00",
+  "co_checked": "2026-12-12T20:57:12+09:00",
+  "co_labels": [
+   "중소기업"
+  ],
+  "co_size": "중소기업",
+  "co_v": 1,
+  "csn": "cGFBbmdQVnNlSTUyRUpGRDM4OUxoQT09",
+  "name": "레드엠",
+  "revenue": 210336,
+  "revenue_by_year": {
+   "2012": 234714,
+   "2013": 210336
+  },
+  "revenue_growth": -10.4,
+  "revenue_year": "2013",
+  "src": "사람인",
+  "v": 2
+ },
  "레오잉글리쉬": {
   "avg_salary": null,
   "checked": "2026-10-26T20:26:50+09:00",
@@ -3062,7 +3083,7 @@
  },
  "박사장가계": {
   "avg_salary": null,
-  "checked": "2026-12-05T12:46:56+09:00",
+  "checked": "2026-12-12T20:57:12+09:00",
   "co_checked": "2026-11-15T21:55:25+09:00",
   "co_labels": [
    "중소기업"
@@ -3087,6 +3108,18 @@
   "jp_reviews": 0,
   "jp_v": 1,
   "name": "㈜발전존중",
+  "src": "사람인",
+  "v": 2
+ },
+ "법무법인서앤율": {
+  "avg_salary": null,
+  "checked": "2026-12-12T20:57:12+09:00",
+  "co_checked": "2026-12-12T20:57:12+09:00",
+  "co_labels": [],
+  "co_size": null,
+  "co_v": 1,
+  "csn": "azBHZCtuVEYrT0xMRFA0S3d2d3E3UT09",
+  "name": "법무법인 서앤율",
   "src": "사람인",
   "v": 2
  },
@@ -6321,6 +6354,21 @@
   "src": "사람인",
   "v": 2
  },
+ "엑스바이브": {
+  "avg_salary": 4656,
+  "checked": "2026-12-12T20:57:12+09:00",
+  "co_checked": "2026-12-12T20:57:12+09:00",
+  "co_labels": [
+   "중소기업",
+   "주식회사"
+  ],
+  "co_size": "중소기업",
+  "co_v": 1,
+  "csn": "WnBCMWZJZmdNMHR6enBKSHBLNmhkQT09",
+  "name": "엑스바이브",
+  "src": "사람인",
+  "v": 2
+ },
  "엑스에이아이": {
   "avg_salary": null,
   "checked": "2026-10-25T19:04:06+09:00",
@@ -6828,7 +6876,7 @@
  },
  "온샷": {
   "avg_salary": null,
-  "checked": "2026-12-05T12:46:56+09:00",
+  "checked": "2026-12-12T20:57:12+09:00",
   "co_checked": "2026-11-20T23:17:30+09:00",
   "co_labels": [],
   "co_size": null,
