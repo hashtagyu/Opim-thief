@@ -1,21 +1,48 @@
 [
  {
   "source": "mediajob",
-  "url": "https://www.mediajob.co.kr/recruit/recruit.htm?cmd=view&rec_idx=327301",
-  "title": "[재택근무/겸직 가능/정규직 전환가능] 유튜브 PD 겸 작가 모집",
-  "company": "비전트랙",
-  "location": "서울 마포구 마포대로 195",
-  "employment": "정규직, 계약직, 기타",
-  "summary": "비전트랙 [재택근무/겸직 가능/정규직 전환가능] 유튜브 영상 PD 겸 작가 모집 모집부분 및 지원자격 모집부분 업무내용 자격요건 및 우대사항 [재택근무/겸직 가능/정규직] 유튜브 영상 PD 겸 작가 모집 - [재택근무/겸직 가능/정규직] 유튜브 영상 PD 겸 작가 모집 - 학력 : 무관 - 성별 : 무관 - 연령 : 무관 - 경력 : 경력 2년 이상 근무조건 회사위치 서울 마포구 마포대로…",
+  "url": "https://www.mediajob.co.kr/recruit/recruit.htm?cmd=view&rec_idx=327389",
+  "title": "[더앤트] AI 영상 총괄 채용",
+  "company": "㈜더앤트",
+  "location": "",
+  "employment": "정규직",
+  "summary": "회사 소개 (주)더앤트(앤트스튜디오)는 웹툰·콘텐츠 IP를 제작하는 스튜디오로, 코스닥 상장사 디앤씨미디어(주)의 100% 자회사입니다. 한 시대에 잠시 소비되고 사라지는 콘텐츠가 아닌, 10년, 20년이 지나도 여전히 사랑받는 `작품`을 지향합니다. 2018년 설립 이후, 격변하는 콘텐츠 시장 속에서도 본질을 잃지 않는 철학과 압도적인 제작 완성도로 꾸준히 성장해 왔습니다. 더앤트는 웹툰…",
   "tools": [],
   "deadline": null,
-  "salary": "연 2,760만원",
+  "salary": "",
+  "avg_salary": 4267,
+  "avg_salary_src": "사람인 기업정보",
+  "employees": null,
+  "jp_rating": 2.8,
+  "jp_reviews": 58,
+  "jp_url": "https://www.jobplanet.co.kr/companies/376383/reviews",
+  "co_size": "중소기업",
+  "revenue": 538651,
+  "revenue_year": "2025",
+  "revenue_growth": -21.0,
+  "revenue_trend": "down",
+  "kind": "job",
+  "rv": 9,
+  "first_seen": "2026-12-13T18:44:56+09:00",
+  "last_seen": "2026-12-13T18:44:56+09:00"
+ },
+ {
+  "source": "mediajob",
+  "url": "https://www.mediajob.co.kr/recruit/recruit.htm?cmd=view&rec_idx=327391",
+  "title": "AI 영상 편집/연출 담당 (1년 이상)",
+  "company": "키다리스튜디오",
+  "location": "서울 특별시 성동구 연무장11길",
+  "employment": "계약직, 기타",
+  "summary": "합류하시게 될 팀을 소개합니다. AI콘텐츠기획팀 은 생성형 AI 기술로 자사 IP를 영상화하기 위한 영상 콘텐츠 기획개발 및 투자 제작을 담당하는 팀입니다. 우선, 자사 IP 영상화를 위한 IP 선정을 비롯하여, 원작 판권 계약 체결 및 원작자와 제작사간 커뮤니케이션을 합니다. 특히, 선정된 IP를 자체 제작하기 위한 대본작업 및 연출, 콘티 작업과 생성된 영상물의 후반작업 및 납품까지 총…",
+  "tools": [],
+  "deadline": null,
+  "salary": "",
   "avg_salary": null,
   "avg_salary_src": "",
   "employees": null,
-  "jp_rating": null,
-  "jp_reviews": null,
-  "jp_url": "",
+  "jp_rating": 2.8,
+  "jp_reviews": 258,
+  "jp_url": "https://www.jobplanet.co.kr/companies/331640/reviews",
   "co_size": "",
   "revenue": null,
   "revenue_year": "",
@@ -23,8 +50,8 @@
   "revenue_trend": "",
   "kind": "job",
   "rv": 9,
-  "first_seen": "2026-12-13T05:58:44+09:00",
-  "last_seen": "2026-12-13T05:58:44+09:00"
+  "first_seen": "2026-12-13T18:44:56+09:00",
+  "last_seen": "2026-12-13T18:44:56+09:00"
  },
  {
   "source": "mediajob",
@@ -51,7 +78,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-12T20:57:12+09:00",
-  "last_seen": "2026-12-13T05:58:44+09:00"
+  "last_seen": "2026-12-13T18:44:56+09:00"
  },
  {
   "source": "wanted",
@@ -217,7 +244,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-11T20:44:55+09:00",
-  "last_seen": "2026-12-13T05:58:44+09:00"
+  "last_seen": "2026-12-13T18:44:56+09:00"
  },
  {
   "source": "remember",
@@ -244,7 +271,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-11T20:44:55+09:00",
-  "last_seen": "2026-12-13T05:58:44+09:00"
+  "last_seen": "2026-12-13T18:44:56+09:00"
  },
  {
   "source": "remember",
@@ -271,7 +298,34 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-11T20:44:55+09:00",
-  "last_seen": "2026-12-13T05:58:44+09:00"
+  "last_seen": "2026-12-13T18:44:56+09:00"
+ },
+ {
+  "source": "mediajob",
+  "url": "https://www.mediajob.co.kr/recruit/recruit.htm?cmd=view&rec_idx=327353",
+  "title": "(주)한국시니어TV에서 제작 PD 를 모집합니다",
+  "company": "시니어TV",
+  "location": "서울 서초구 남부순환로 2265",
+  "employment": "계약직, 기타",
+  "summary": "(주)한국시니어TV에서 제작PD를 모집합니다 - 콘텐츠 기획 가능자 - 스튜디오 프로그램 제작 경험자 우대 - 스튜디오 녹화, 편집, 마스터 입고 등 방송 제작 전반적 관리 - Ai 영상 작업 가능자 - 경력 3년이상 7년 이하​ ​",
+  "tools": [],
+  "deadline": null,
+  "salary": "",
+  "avg_salary": null,
+  "avg_salary_src": "",
+  "employees": null,
+  "jp_rating": null,
+  "jp_reviews": null,
+  "jp_url": "",
+  "co_size": "",
+  "revenue": null,
+  "revenue_year": "",
+  "revenue_growth": null,
+  "revenue_trend": "",
+  "kind": "job",
+  "rv": 9,
+  "first_seen": "2026-12-10T19:44:37+09:00",
+  "last_seen": "2026-12-13T18:44:56+09:00"
  },
  {
   "source": "albamon",
@@ -298,34 +352,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-12-10T19:44:37+09:00",
-  "last_seen": "2026-12-13T05:58:44+09:00"
- },
- {
-  "source": "mediajob",
-  "url": "https://www.mediajob.co.kr/recruit/recruit.htm?cmd=view&rec_idx=327353",
-  "title": "(주)한국시니어TV에서 제작 PD 를 모집합니다.",
-  "company": "시니어TV",
-  "location": "서울 서초구 남부순환로 2265",
-  "employment": "계약직, 기타",
-  "summary": "(주)한국시니어TV에서 제작PD를 모집합니다 - 콘텐츠 기획 가능자 - 스튜디오 프로그램 제작 경험자 우대 - 스튜디오 녹화, 편집, 마스터 입고 등 방송 제작 전반적 관리 - Ai 영상 작업 가능자 - 경력 3년이상 7년 이하​ ​",
-  "tools": [],
-  "deadline": null,
-  "salary": "",
-  "avg_salary": null,
-  "avg_salary_src": "",
-  "employees": null,
-  "jp_rating": null,
-  "jp_reviews": null,
-  "jp_url": "",
-  "co_size": "",
-  "revenue": null,
-  "revenue_year": "",
-  "revenue_growth": null,
-  "revenue_trend": "",
-  "kind": "job",
-  "rv": 9,
-  "first_seen": "2026-12-10T19:44:37+09:00",
-  "last_seen": "2026-12-12T20:57:12+09:00"
+  "last_seen": "2026-12-13T18:44:56+09:00"
  },
  {
   "source": "mediajob",
@@ -408,7 +435,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-08T16:50:44+09:00",
-  "last_seen": "2026-12-13T05:58:44+09:00"
+  "last_seen": "2026-12-13T18:44:56+09:00"
  },
  {
   "source": "albamon",
@@ -516,7 +543,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-12-07T12:45:59+09:00",
-  "last_seen": "2026-12-13T05:58:44+09:00"
+  "last_seen": "2026-12-13T18:44:56+09:00"
  },
  {
   "source": "albamon",
@@ -543,7 +570,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-12-07T12:45:59+09:00",
-  "last_seen": "2026-12-13T05:58:44+09:00"
+  "last_seen": "2026-12-13T18:44:56+09:00"
  },
  {
   "source": "albamon",
@@ -597,7 +624,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-12-02T09:12:19+09:00",
-  "last_seen": "2026-12-11T06:13:55+09:00"
+  "last_seen": "2026-12-13T18:44:56+09:00"
  },
  {
   "source": "incruit",
@@ -624,7 +651,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-01T20:09:25+09:00",
-  "last_seen": "2026-12-13T05:58:44+09:00"
+  "last_seen": "2026-12-13T18:44:56+09:00"
  },
  {
   "source": "incruit",
@@ -678,7 +705,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-01T02:19:35+09:00",
-  "last_seen": "2026-12-13T05:58:44+09:00"
+  "last_seen": "2026-12-13T18:44:56+09:00"
  },
  {
   "source": "albamon",
@@ -705,7 +732,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-29T12:12:02+09:00",
-  "last_seen": "2026-12-13T05:58:44+09:00"
+  "last_seen": "2026-12-13T18:44:56+09:00"
  },
  {
   "source": "albamon",
@@ -732,7 +759,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-27T00:39:12+09:00",
-  "last_seen": "2026-12-13T05:58:44+09:00"
+  "last_seen": "2026-12-13T18:44:56+09:00"
  },
  {
   "source": "incruit",
@@ -759,7 +786,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-24T15:20:15+09:00",
-  "last_seen": "2026-12-13T05:58:44+09:00"
+  "last_seen": "2026-12-13T18:44:56+09:00"
  },
  {
   "source": "linkedin",
@@ -847,7 +874,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-20T23:17:30+09:00",
-  "last_seen": "2026-12-13T05:58:44+09:00"
+  "last_seen": "2026-12-13T18:44:56+09:00"
  },
  {
   "source": "mediajob",
@@ -874,7 +901,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-15T21:55:25+09:00",
-  "last_seen": "2026-12-13T05:58:44+09:00"
+  "last_seen": "2026-12-13T18:44:56+09:00"
  },
  {
   "source": "wanted",
@@ -1021,7 +1048,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-10T22:42:22+09:00",
-  "last_seen": "2026-12-13T05:58:44+09:00"
+  "last_seen": "2026-12-13T18:44:56+09:00"
  },
  {
   "source": "jobkorea",
@@ -1048,7 +1075,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-10T22:42:22+09:00",
-  "last_seen": "2026-12-13T05:58:44+09:00"
+  "last_seen": "2026-12-13T18:44:56+09:00"
  },
  {
   "source": "mediajob",
@@ -1102,7 +1129,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-12-13T05:58:44+09:00"
+  "last_seen": "2026-12-13T18:44:56+09:00"
  },
  {
   "source": "jobkorea",
@@ -1129,7 +1156,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-12-13T05:58:44+09:00"
+  "last_seen": "2026-12-13T18:44:56+09:00"
  },
  {
   "source": "jobkorea",
@@ -1156,7 +1183,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-12-13T05:58:44+09:00"
+  "last_seen": "2026-12-13T18:44:56+09:00"
  },
  {
   "source": "jobkorea",
@@ -1183,7 +1210,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-12-13T05:58:44+09:00"
+  "last_seen": "2026-12-13T18:44:56+09:00"
  },
  {
   "source": "jobkorea",
@@ -1237,7 +1264,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-22T19:30:53+09:00",
-  "last_seen": "2026-12-13T05:58:44+09:00"
+  "last_seen": "2026-12-13T18:44:56+09:00"
  },
  {
   "source": "jobkorea",
@@ -1267,7 +1294,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-10-22T09:51:28+09:00",
-  "last_seen": "2026-12-13T05:58:44+09:00"
+  "last_seen": "2026-12-13T18:44:56+09:00"
  },
  {
   "source": "jobkorea",
@@ -1294,7 +1321,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-10-20T10:12:56+09:00",
-  "last_seen": "2026-12-13T05:58:44+09:00"
+  "last_seen": "2026-12-13T18:44:56+09:00"
  },
  {
   "source": "wanted",
@@ -1410,7 +1437,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-19T20:08:05+09:00",
-  "last_seen": "2026-12-13T05:58:44+09:00"
+  "last_seen": "2026-12-13T18:44:56+09:00"
  },
  {
   "source": "jobkorea",
@@ -1440,7 +1467,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-10-19T20:08:05+09:00",
-  "last_seen": "2026-12-13T05:58:44+09:00"
+  "last_seen": "2026-12-13T18:44:56+09:00"
  },
  {
   "source": "saramin",
@@ -1467,7 +1494,7 @@
   "kind": "gig",
   "rv": 4,
   "first_seen": "2026-10-16T19:03:42+09:00",
-  "last_seen": "2026-12-13T05:58:44+09:00"
+  "last_seen": "2026-12-13T18:44:56+09:00"
  },
  {
   "source": "saramin",
@@ -1553,7 +1580,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-14T19:30:30+09:00",
-  "last_seen": "2026-12-13T05:58:44+09:00"
+  "last_seen": "2026-12-13T18:44:56+09:00"
  },
  {
   "source": "jobkorea",
@@ -1585,7 +1612,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-10-14T19:30:30+09:00",
-  "last_seen": "2026-12-13T05:58:44+09:00"
+  "last_seen": "2026-12-13T18:44:56+09:00"
  },
  {
   "source": "jobkorea",
