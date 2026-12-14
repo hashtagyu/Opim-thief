@@ -1,38 +1,178 @@
 [
  {
   "source": "wanted",
-  "url": "https://www.wanted.co.kr/wd/388800",
-  "title": "AI Artist / AI Content Creator",
-  "company": "블루개러지(Blue Garage)",
-  "location": "강동구 성안로 7-13 2층",
+  "url": "https://www.wanted.co.kr/wd/403130",
+  "title": "AI 드라마 PD",
+  "company": "인생2막",
+  "location": "경기 성남시 분당구 정자로 13, 3층",
   "employment": "",
-  "summary": "Blue Garage는 JYP Entertainment의 자회사로, 기술과 IP(지식 재산권)의 융합을 통해 엔터테인먼트 경험의 새로운 가능성을 구현하기 위해 설립되었습니다. 기존 JYP360에서 사명을 변경하며, 단순한 IP 유통을 넘어 AI와 플랫폼 기술을 중심으로 콘텐츠 제작과 팬 경험의 패러다임을 새롭게 정의하기 위한 도약을 시작했습니다. 설립 4년 만에 연 매출 1200억 원 이상…",
+  "summary": "인생2막의 민담 드라마 유튜브, 함께 만들 크루를 찾습니다. 카메라도, 배우도, 세트도 없습니다. AI로 조선의 저잣거리를 만들고, 할머니가 들려주던 이야기를 드라마로 올립니다. 전·현직 PD들이 AI로 운영하는 수익화 유튜브 채널 전문 스튜디오 [인생2막] PD 채용에 작문 시험을 왜 보죠? 출신X 이력X 학벌X 저희는 오직 감각만 봅니다. • 끝까지 보게 만드는 이야기 • 클릭을 부르는…",
   "tools": [],
   "deadline": "상시",
   "salary": "",
-  "avg_salary": 8614,
+  "avg_salary": null,
+  "avg_salary_src": "",
+  "employees": null,
+  "jp_rating": null,
+  "jp_reviews": null,
+  "jp_url": "",
+  "co_size": "",
+  "revenue": null,
+  "revenue_year": "",
+  "revenue_growth": null,
+  "revenue_trend": "",
+  "kind": "job",
+  "rv": 9,
+  "first_seen": "2026-12-14T19:10:17+09:00",
+  "last_seen": "2026-12-14T19:10:17+09:00"
+ },
+ {
+  "source": "wanted",
+  "url": "https://www.wanted.co.kr/wd/397310",
+  "title": "AI 영상 제작 PD",
+  "company": "이엠엑스",
+  "location": "서울 마포구 월드컵북로1길 26-12, 1~6층",
+  "employment": "",
+  "summary": "EMX는 영화와 애니메이션 제작 과정을 돕는 도구를 개발하는 회사입니다. 기획, 콘티, 레퍼런스 영상 제작부터 리뷰와 수정, 작품 공개까지 각 단계의 작업이 자연스럽게 이어지도록 만드는 것이 목표입니다. 현장에서 쓸 만한 도구를 만들려면 실제 제작 과정도 잘 알아야 한다고 생각합니다. 원하는 장면을 만드는 데 어디서 시간이 걸리는지, 수정 요청을 반영할 때 어떤 작업이 반복되는지 직접 겪어…",
+  "tools": [
+   "Higgsfield",
+   "ComfyUI",
+   "Kling",
+   "Midjourney"
+  ],
+  "deadline": "상시",
+  "salary": "",
+  "avg_salary": 7605,
   "avg_salary_src": "사람인 기업정보",
-  "employees": 95,
+  "employees": null,
+  "jp_rating": 5.0,
+  "jp_reviews": 2,
+  "jp_url": "https://www.jobplanet.co.kr/companies/498095/reviews",
+  "co_size": "중소기업",
+  "revenue": 44415,
+  "revenue_year": "2025",
+  "revenue_growth": 605.7,
+  "revenue_trend": "up",
+  "kind": "job",
+  "rv": 9,
+  "first_seen": "2026-12-14T19:10:17+09:00",
+  "last_seen": "2026-12-14T19:10:17+09:00"
+ },
+ {
+  "source": "wanted",
+  "url": "https://www.wanted.co.kr/wd/403339",
+  "title": "2D·3D 애니메이션 생성 AI크리에이터",
+  "company": "니우스엔",
+  "location": "서울 강남구 도산대로57길 18, 5층",
+  "employment": "",
+  "summary": "#회사 소개 ㈜니우스엔은 2D·3D 애니메이션과 생성형 AI 기술을 활용해 애니메이션 및 영상 제작의 패러다임을 바꾸고자 하는 목표를 가지고 독보적인 기술을 기반으로 스토리 분석부터 캐릭터, 연출, 사운드, 모션까지 제작 전 과정을 시스템화한 자체 AI 워크스테이션을 운영하고 있습니다. 니우스엔은 단순한 영상 제작사가 아니라 AI가 이야기를 이해하고 제작하는 Production System…",
+  "tools": [],
+  "deadline": "2027-03-14",
+  "salary": "",
+  "avg_salary": 5043,
+  "avg_salary_src": "사람인 기업정보",
+  "employees": null,
+  "jp_rating": 2.4,
+  "jp_reviews": 9,
+  "jp_url": "https://www.jobplanet.co.kr/companies/508149/reviews",
+  "co_size": "",
+  "revenue": null,
+  "revenue_year": "",
+  "revenue_growth": null,
+  "revenue_trend": "",
+  "kind": "job",
+  "rv": 9,
+  "first_seen": "2026-12-14T19:10:17+09:00",
+  "last_seen": "2026-12-14T19:10:17+09:00"
+ },
+ {
+  "source": "remember",
+  "url": "https://career.rememberapp.co.kr/job/posting/360843",
+  "title": "AI 숏드라마 영상 편집자",
+  "company": "(주)에덴크리에이티브스튜디오",
+  "location": "서울특별시 서초구",
+  "employment": "",
+  "summary": "• 대본과 장면별 원본을 검토해 가편집본을 만듭니다. 첫 장면에서 상황을 빠르게 전달하고 인물의 반응이 잘 보이도록 컷의 순서와 길이를 조절합니다. • 생성 영상에서 동작이 튀거나 시선이 어긋나는 부분을 찾아 편집으로 연결합니다. 추가 제작이 필요한 컷은 타임코드와 수정 이유를 영상 제작자에게 전달합니다. • 대사와 입 모양을 맞추고 호흡, 공간음, 효과음, 음악의 크기와 타이밍을 다듬습니…",
+  "tools": [],
+  "deadline": null,
+  "salary": "",
+  "avg_salary": null,
+  "avg_salary_src": "",
+  "employees": null,
   "jp_rating": null,
   "jp_reviews": null,
   "jp_url": "",
   "co_size": "중소기업",
-  "revenue": 12235494,
-  "revenue_year": "2025",
-  "revenue_growth": 34.9,
-  "revenue_trend": "up",
+  "revenue": null,
+  "revenue_year": "",
+  "revenue_growth": null,
+  "revenue_trend": "",
   "kind": "job",
   "rv": 9,
-  "first_seen": "2026-12-14T05:14:45+09:00",
-  "last_seen": "2026-12-14T05:14:45+09:00"
+  "first_seen": "2026-12-14T19:10:17+09:00",
+  "last_seen": "2026-12-14T19:10:17+09:00"
+ },
+ {
+  "source": "remember",
+  "url": "https://career.rememberapp.co.kr/job/posting/360842",
+  "title": "숏드라마 AI 영상 크리에이터",
+  "company": "(주)에덴크리에이티브스튜디오",
+  "location": "서울특별시 서초구",
+  "employment": "",
+  "summary": "• 대본을 장면별로 나누고 9:16 화면에서 인물의 표정, 시선, 이동 경로가 잘 보이도록 콘티와 구도를 정합니다. • 인물의 얼굴과 의상, 공간과 소품의 기준 이미지를 만들고, 생성형 AI로 장면별 이미지와 영상을 제작합니다. • 앞 컷의 마지막 프레임과 다음 컷의 첫 프레임을 비교합니다. 시선이나 동작이 끊기는 구간은 참조 이미지와 동작 지시를 바꿔 다시 만듭니다. • 편집자가 장면을…",
+  "tools": [],
+  "deadline": null,
+  "salary": "",
+  "avg_salary": null,
+  "avg_salary_src": "",
+  "employees": null,
+  "jp_rating": null,
+  "jp_reviews": null,
+  "jp_url": "",
+  "co_size": "중소기업",
+  "revenue": null,
+  "revenue_year": "",
+  "revenue_growth": null,
+  "revenue_trend": "",
+  "kind": "job",
+  "rv": 9,
+  "first_seen": "2026-12-14T19:10:17+09:00",
+  "last_seen": "2026-12-14T19:10:17+09:00"
+ },
+ {
+  "source": "albamon",
+  "url": "https://www.albamon.com/jobs/detail/120778345",
+  "title": "백만봉화장지 AI 활용 SNS 영상 담당자 모집 (기획/촬영/편집)",
+  "company": "주식회사 티슈갤러리",
+  "location": "경기 남양주시",
+  "employment": "정규직, 계약직",
+  "summary": "주식회사 티슈갤러리 에서 채용을 진행합니다. 업직종:동영상촬영·편집,그래픽·영상·편집디자인,바이럴·SNS마케팅 근무기간:3개월~6개월 복리후생:국민연금,고용보험,산재보험,건강보험 우대조건:차량소지,컴퓨터활용가능,유사업무경험우대,인근거주우대",
+  "tools": [],
+  "deadline": "2027-01-03",
+  "salary": "",
+  "avg_salary": null,
+  "avg_salary_src": "",
+  "employees": null,
+  "jp_rating": null,
+  "jp_reviews": null,
+  "jp_url": "",
+  "co_size": "",
+  "revenue": null,
+  "revenue_year": "",
+  "revenue_growth": null,
+  "revenue_trend": "",
+  "kind": "job",
+  "rv": 9,
+  "first_seen": "2026-12-14T19:10:17+09:00",
+  "last_seen": "2026-12-14T19:10:17+09:00"
  },
  {
   "source": "albamon",
   "url": "https://www.albamon.com/jobs/detail/120767253",
-  "title": "AI 영상 제작자 채용",
+  "title": "㈜인비즈 AI 영상 제작자 채용",
   "company": "㈜인비즈",
   "location": "서울 송파구",
-  "employment": "정규직, 파트타임",
+  "employment": "아르바이트",
   "summary": "(주)인비즈에서 채용을 진행합니다. 업직종:디자인 기타,그래픽·영상·편집디자인,동영상촬영·편집 근무기간:1년이상 복리후생:국민연금,고용보험,산재보험,건강보험,연차,정기보너스,퇴직금,야간근로수당,휴일근로수당,명절 귀향비 지급,각종 경조금 우대조건:유사업무경험우대,인근거주우대",
   "tools": [],
   "deadline": "2026-12-18",
@@ -51,7 +191,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-12-14T05:14:45+09:00",
-  "last_seen": "2026-12-14T05:14:45+09:00"
+  "last_seen": "2026-12-14T19:10:17+09:00"
  },
  {
   "source": "mediajob",
@@ -78,7 +218,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-13T18:44:56+09:00",
-  "last_seen": "2026-12-14T05:14:45+09:00"
+  "last_seen": "2026-12-14T19:10:17+09:00"
  },
  {
   "source": "mediajob",
@@ -105,7 +245,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-13T18:44:56+09:00",
-  "last_seen": "2026-12-14T05:14:45+09:00"
+  "last_seen": "2026-12-14T19:10:17+09:00"
  },
  {
   "source": "wanted",
@@ -132,34 +272,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-12T20:57:12+09:00",
-  "last_seen": "2026-12-14T05:14:45+09:00"
- },
- {
-  "source": "wanted",
-  "url": "https://www.wanted.co.kr/wd/383147",
-  "title": "AI 유튜브 기획 PD (3년 이상)",
-  "company": "지니파이",
-  "location": "서울",
-  "employment": "",
-  "summary": "지니파이는 AI 커뮤니티 지피터스와 기업 AI 교육을 운영합니다. 우리 팀이 먼저 AI-Native 조직으로 전환하며 익힌 방법을 기업 교육과 AX 구축 프로젝트로 고객사에 옮깁니다. 에이전트가 업무를 실행하고 결과에서 배워 방법을 고치는 자율 주행·자가 개선을 실험합니다. 2026년 예상 매출은 17억원입니다. 3년 내 100배 성장을 목표로 합니다. 함께 일하는 팀원은 10명입니다. A…",
-  "tools": [],
-  "deadline": "상시",
-  "salary": "",
-  "avg_salary": 8731,
-  "avg_salary_src": "사람인 기업정보",
-  "employees": null,
-  "jp_rating": null,
-  "jp_reviews": null,
-  "jp_url": "",
-  "co_size": "중소기업",
-  "revenue": 112173,
-  "revenue_year": "2025",
-  "revenue_growth": 60.7,
-  "revenue_trend": "up",
-  "kind": "job",
-  "rv": 9,
-  "first_seen": "2026-12-12T20:57:12+09:00",
-  "last_seen": "2026-12-14T05:14:45+09:00"
+  "last_seen": "2026-12-14T19:10:17+09:00"
  },
  {
   "source": "wanted",
@@ -190,7 +303,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-12T20:57:12+09:00",
-  "last_seen": "2026-12-14T05:14:45+09:00"
+  "last_seen": "2026-12-14T19:10:17+09:00"
  },
  {
   "source": "wanted",
@@ -217,7 +330,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-12T20:57:12+09:00",
-  "last_seen": "2026-12-14T05:14:45+09:00"
+  "last_seen": "2026-12-14T19:10:17+09:00"
  },
  {
   "source": "wanted",
@@ -244,7 +357,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-12T20:57:12+09:00",
-  "last_seen": "2026-12-14T05:14:45+09:00"
+  "last_seen": "2026-12-14T19:10:17+09:00"
  },
  {
   "source": "mediajob",
@@ -268,6 +381,33 @@
   "revenue_year": "",
   "revenue_growth": null,
   "revenue_trend": "",
+  "kind": "job",
+  "rv": 9,
+  "first_seen": "2026-12-12T20:57:12+09:00",
+  "last_seen": "2026-12-14T19:10:17+09:00"
+ },
+ {
+  "source": "wanted",
+  "url": "https://www.wanted.co.kr/wd/383147",
+  "title": "AI 유튜브 기획 PD (3년 이상)",
+  "company": "지니파이",
+  "location": "서울",
+  "employment": "",
+  "summary": "지니파이는 AI 커뮤니티 지피터스와 기업 AI 교육을 운영합니다. 우리 팀이 먼저 AI-Native 조직으로 전환하며 익힌 방법을 기업 교육과 AX 구축 프로젝트로 고객사에 옮깁니다. 에이전트가 업무를 실행하고 결과에서 배워 방법을 고치는 자율 주행·자가 개선을 실험합니다. 2026년 예상 매출은 17억원입니다. 3년 내 100배 성장을 목표로 합니다. 함께 일하는 팀원은 10명입니다. A…",
+  "tools": [],
+  "deadline": "상시",
+  "salary": "",
+  "avg_salary": 8731,
+  "avg_salary_src": "사람인 기업정보",
+  "employees": null,
+  "jp_rating": null,
+  "jp_reviews": null,
+  "jp_url": "",
+  "co_size": "중소기업",
+  "revenue": 112173,
+  "revenue_year": "2025",
+  "revenue_growth": 60.7,
+  "revenue_trend": "up",
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-12T20:57:12+09:00",
@@ -298,7 +438,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-11T20:44:55+09:00",
-  "last_seen": "2026-12-14T05:14:45+09:00"
+  "last_seen": "2026-12-14T19:10:17+09:00"
  },
  {
   "source": "remember",
@@ -325,7 +465,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-11T20:44:55+09:00",
-  "last_seen": "2026-12-14T05:14:45+09:00"
+  "last_seen": "2026-12-14T19:10:17+09:00"
  },
  {
   "source": "remember",
@@ -379,7 +519,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-10T19:44:37+09:00",
-  "last_seen": "2026-12-14T05:14:45+09:00"
+  "last_seen": "2026-12-14T19:10:17+09:00"
  },
  {
   "source": "albamon",
@@ -597,7 +737,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-12-07T12:45:59+09:00",
-  "last_seen": "2026-12-14T05:14:45+09:00"
+  "last_seen": "2026-12-14T19:10:17+09:00"
  },
  {
   "source": "albamon",
@@ -624,7 +764,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-12-07T12:45:59+09:00",
-  "last_seen": "2026-12-14T05:14:45+09:00"
+  "last_seen": "2026-12-14T19:10:17+09:00"
  },
  {
   "source": "albamon",
@@ -678,7 +818,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-12-02T09:12:19+09:00",
-  "last_seen": "2026-12-14T05:14:45+09:00"
+  "last_seen": "2026-12-14T19:10:17+09:00"
  },
  {
   "source": "incruit",
@@ -705,7 +845,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-01T20:09:25+09:00",
-  "last_seen": "2026-12-14T05:14:45+09:00"
+  "last_seen": "2026-12-14T19:10:17+09:00"
  },
  {
   "source": "incruit",
@@ -759,7 +899,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-01T02:19:35+09:00",
-  "last_seen": "2026-12-14T05:14:45+09:00"
+  "last_seen": "2026-12-14T19:10:17+09:00"
  },
  {
   "source": "albamon",
@@ -786,7 +926,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-29T12:12:02+09:00",
-  "last_seen": "2026-12-14T05:14:45+09:00"
+  "last_seen": "2026-12-14T19:10:17+09:00"
  },
  {
   "source": "albamon",
@@ -813,7 +953,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-27T00:39:12+09:00",
-  "last_seen": "2026-12-14T05:14:45+09:00"
+  "last_seen": "2026-12-14T19:10:17+09:00"
  },
  {
   "source": "incruit",
@@ -840,7 +980,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-24T15:20:15+09:00",
-  "last_seen": "2026-12-14T05:14:45+09:00"
+  "last_seen": "2026-12-14T19:10:17+09:00"
  },
  {
   "source": "linkedin",
@@ -901,7 +1041,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-22T22:32:53+09:00",
-  "last_seen": "2026-12-14T05:14:45+09:00"
+  "last_seen": "2026-12-14T19:10:17+09:00"
  },
  {
   "source": "albamon",
@@ -928,7 +1068,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-20T23:17:30+09:00",
-  "last_seen": "2026-12-14T05:14:45+09:00"
+  "last_seen": "2026-12-14T19:10:17+09:00"
  },
  {
   "source": "mediajob",
@@ -955,7 +1095,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-15T21:55:25+09:00",
-  "last_seen": "2026-12-14T05:14:45+09:00"
+  "last_seen": "2026-12-14T19:10:17+09:00"
  },
  {
   "source": "wanted",
@@ -990,34 +1130,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-15T11:05:38+09:00",
-  "last_seen": "2026-12-14T05:14:45+09:00"
- },
- {
-  "source": "wanted",
-  "url": "https://www.wanted.co.kr/wd/398172",
-  "title": "생성형 AI 영상 콘텐츠 기획·제작",
-  "company": "퍼플아카데미",
-  "location": "서울",
-  "employment": "",
-  "summary": "퍼플아카데미와 함께 성장하며 발전할 인재를 모집합니다. 퍼플아카데미는 빠르게 변화하는 한국 영어교육 시장에서 진정한 영어교육 환경을 만들기 위해 끊임없이 도전하며, 고객에게 더 나은 학습 경험을 제공하고자 최신 기술과 플랫폼을 활용해 최적의 영어교육 솔루션을 연구·개발하는 기업입니다. 비영어권 학습자들이 영어를 더 빠르고 정확하게 습득할 수 있도록 현지 커리큘럼과 시스템을 재구성하고, 새로…",
-  "tools": [],
-  "deadline": "2026-12-14",
-  "salary": "",
-  "avg_salary": 4233,
-  "avg_salary_src": "사람인 기업정보",
-  "employees": null,
-  "jp_rating": null,
-  "jp_reviews": null,
-  "jp_url": "",
-  "co_size": "중소기업",
-  "revenue": null,
-  "revenue_year": "",
-  "revenue_growth": null,
-  "revenue_trend": "",
-  "kind": "job",
-  "rv": 9,
-  "first_seen": "2026-11-15T11:05:38+09:00",
-  "last_seen": "2026-12-14T05:14:45+09:00"
+  "last_seen": "2026-12-14T19:10:17+09:00"
  },
  {
   "source": "wanted",
@@ -1037,6 +1150,33 @@
   "jp_reviews": null,
   "jp_url": "",
   "co_size": "",
+  "revenue": null,
+  "revenue_year": "",
+  "revenue_growth": null,
+  "revenue_trend": "",
+  "kind": "job",
+  "rv": 9,
+  "first_seen": "2026-11-15T11:05:38+09:00",
+  "last_seen": "2026-12-14T19:10:17+09:00"
+ },
+ {
+  "source": "wanted",
+  "url": "https://www.wanted.co.kr/wd/398172",
+  "title": "생성형 AI 영상 콘텐츠 기획·제작",
+  "company": "퍼플아카데미",
+  "location": "서울",
+  "employment": "",
+  "summary": "퍼플아카데미와 함께 성장하며 발전할 인재를 모집합니다. 퍼플아카데미는 빠르게 변화하는 한국 영어교육 시장에서 진정한 영어교육 환경을 만들기 위해 끊임없이 도전하며, 고객에게 더 나은 학습 경험을 제공하고자 최신 기술과 플랫폼을 활용해 최적의 영어교육 솔루션을 연구·개발하는 기업입니다. 비영어권 학습자들이 영어를 더 빠르고 정확하게 습득할 수 있도록 현지 커리큘럼과 시스템을 재구성하고, 새로…",
+  "tools": [],
+  "deadline": "2026-12-14",
+  "salary": "",
+  "avg_salary": 4233,
+  "avg_salary_src": "사람인 기업정보",
+  "employees": null,
+  "jp_rating": null,
+  "jp_reviews": null,
+  "jp_url": "",
+  "co_size": "중소기업",
   "revenue": null,
   "revenue_year": "",
   "revenue_growth": null,
@@ -1318,7 +1458,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-22T19:30:53+09:00",
-  "last_seen": "2026-12-14T05:14:45+09:00"
+  "last_seen": "2026-12-14T19:10:17+09:00"
  },
  {
   "source": "jobkorea",
@@ -1375,7 +1515,37 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-10-20T10:12:56+09:00",
-  "last_seen": "2026-12-14T05:14:45+09:00"
+  "last_seen": "2026-12-14T19:10:17+09:00"
+ },
+ {
+  "source": "wanted",
+  "url": "https://www.wanted.co.kr/wd/393283",
+  "title": "AI Artist / AI Content Producer",
+  "company": "블루개러지(Blue Garage)",
+  "location": "서울",
+  "employment": "",
+  "summary": "Blue Garage는 JYP Entertainment의 자회사로, 기술과 IP(지식 재산권)의 융합을 통해 엔터테인먼트 경험의 새로운 가능성을 구현하기 위해 설립되었습니다. 기존 JYP360에서 사명을 변경하며, 단순한 IP 유통을 넘어 AI와 플랫폼 기술을 중심으로 콘텐츠 제작과 팬 경험의 패러다임을 새롭게 정의하기 위한 도약을 시작했습니다. 설립 4년 만에 연 매출 1200억 원 이상…",
+  "tools": [
+   "Seedance",
+   "Kling"
+  ],
+  "deadline": "상시",
+  "salary": "",
+  "avg_salary": 8614,
+  "avg_salary_src": "사람인 기업정보",
+  "employees": 95,
+  "jp_rating": null,
+  "jp_reviews": null,
+  "jp_url": "",
+  "co_size": "중소기업",
+  "revenue": 12235494,
+  "revenue_year": "2025",
+  "revenue_growth": 34.9,
+  "revenue_trend": "up",
+  "kind": "job",
+  "rv": 9,
+  "first_seen": "2026-10-20T10:12:56+09:00",
+  "last_seen": "2026-12-14T19:10:17+09:00"
  },
  {
   "source": "wanted",
@@ -1404,36 +1574,6 @@
   "revenue_year": "",
   "revenue_growth": null,
   "revenue_trend": "",
-  "kind": "job",
-  "rv": 9,
-  "first_seen": "2026-10-20T10:12:56+09:00",
-  "last_seen": "2026-12-14T05:14:45+09:00"
- },
- {
-  "source": "wanted",
-  "url": "https://www.wanted.co.kr/wd/393283",
-  "title": "AI Artist / AI Content Producer",
-  "company": "블루개러지(Blue Garage)",
-  "location": "서울",
-  "employment": "",
-  "summary": "Blue Garage는 JYP Entertainment의 자회사로, 기술과 IP(지식 재산권)의 융합을 통해 엔터테인먼트 경험의 새로운 가능성을 구현하기 위해 설립되었습니다. 기존 JYP360에서 사명을 변경하며, 단순한 IP 유통을 넘어 AI와 플랫폼 기술을 중심으로 콘텐츠 제작과 팬 경험의 패러다임을 새롭게 정의하기 위한 도약을 시작했습니다. 설립 4년 만에 연 매출 1200억 원 이상…",
-  "tools": [
-   "Seedance",
-   "Kling"
-  ],
-  "deadline": "상시",
-  "salary": "",
-  "avg_salary": 8614,
-  "avg_salary_src": "사람인 기업정보",
-  "employees": 95,
-  "jp_rating": null,
-  "jp_reviews": null,
-  "jp_url": "",
-  "co_size": "중소기업",
-  "revenue": 12235494,
-  "revenue_year": "2025",
-  "revenue_growth": 34.9,
-  "revenue_trend": "up",
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-10-20T10:12:56+09:00",
@@ -1491,7 +1631,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-19T20:08:05+09:00",
-  "last_seen": "2026-12-14T05:14:45+09:00"
+  "last_seen": "2026-12-14T19:10:17+09:00"
  },
  {
   "source": "jobkorea",
@@ -1548,7 +1688,7 @@
   "kind": "gig",
   "rv": 4,
   "first_seen": "2026-10-16T19:03:42+09:00",
-  "last_seen": "2026-12-14T05:14:45+09:00"
+  "last_seen": "2026-12-14T19:10:17+09:00"
  },
  {
   "source": "saramin",
