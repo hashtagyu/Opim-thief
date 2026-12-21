@@ -1,13 +1,17 @@
 [
  {
   "source": "remember",
-  "url": "https://career.rememberapp.co.kr/job/posting/361980",
-  "title": "[아이엠펫] 콘텐츠 PD (유튜브)",
-  "company": "(주)아이엠펫",
-  "location": "서울특별시 용산구",
+  "url": "https://career.rememberapp.co.kr/job/posting/362119",
+  "title": "[PH엔터] 유튜브 콘텐츠 PD (1인 제작)",
+  "company": "(주)클립머스",
+  "location": "서울특별시 성동구",
   "employment": "",
-  "summary": "• 아이엠펫 유튜브 채널 운영: 업로드, 제목과 설명, 댓글 관리 • 영상 기획과 구성안 작성 • 크리에이터와 함께하는 외부 촬영 진행과 직접 촬영 • 영상 편집과 자막, 썸네일 제작 • 제작 일정 관리 • 채널 성과(조회수, 시청 지속 시간, 구독자) 분석과 개선 • 유튜브 영상 기획·제작 경력 3년 이상 10년 이하 • 기획부터 촬영, 편집까지 혼자 끝내 본 경험 • 프리미어 프로 또는…",
-  "tools": [],
+  "summary": "1. 콘텐츠 기획 - 유튜브 쇼츠·틱톡·릴스 숏폼 콘텐츠 기획 - 아이템 발굴, 구성안 및 촬영 대본 작성 2. 촬영 및 편집 - 스튜디오·현장 촬영 진행 (조명·오디오 세팅 포함) - 컷 편집, 자막, 색보정, 사운드 등 후반 작업 3. 채널 운영 및 성과 관리 - 콘텐츠 업로드, 제목·해시태그 최적화 - 댓글 및 커뮤니티 관리 - 조회수, 시청 지속률 등 성과 분석 및 개선 - 영상 콘…",
+  "tools": [
+   "Higgsfield",
+   "Kling",
+   "Runway"
+  ],
   "deadline": null,
   "salary": "",
   "avg_salary": null,
@@ -23,35 +27,62 @@
   "revenue_trend": "",
   "kind": "job",
   "rv": 9,
-  "first_seen": "2026-12-21T10:31:02+09:00",
-  "last_seen": "2026-12-21T10:31:02+09:00"
+  "first_seen": "2026-12-21T22:27:02+09:00",
+  "last_seen": "2026-12-21T22:27:02+09:00"
  },
  {
-  "source": "linkedin",
-  "url": "https://www.linkedin.com/jobs/view/4499632828",
-  "title": "유튜브 컨텐츠PD",
-  "company": "(주)리얼피에셋컨설팅",
-  "location": "서울",
+  "source": "remember",
+  "url": "https://career.rememberapp.co.kr/job/posting/362190",
+  "title": "AI 영상 디렉터",
+  "company": "(주)인핸스",
+  "location": "서울특별시 전체",
   "employment": "",
-  "summary": "[채용] 유튜브 박병찬의 부자병법 | 크리에이터 PD 모집 단순히 영상을 잘 편집하는 사람이 아닌, 콘텐츠의 방향을 함께 고민하고 새로운 시도를 만들어 나갈 크리에이터를 찾습니다. 26만 명의 구독자를 보유한 부동산 전문 유튜브 채널 ‘박병찬의 부자병법’에서 기획, 촬영, 편집, 디자인, AI 활용까지 영상 제작 전반을 함께할 동료를 모집합니다. 부동산이라는 전문적인 분야를 더 쉽고, 재미…",
+  "summary": "1) AI 기반 영상 콘셉트 및 연출 기획 • Enhans의 브랜드, 기술, 제품 메시지를 영상 언어로 해석하고 콘셉트화 • 생성형 AI 툴을 활용한 비주얼 스타일, 무드, 톤앤매너 방향 설정 • 단순 제작이 아닌, 브랜드 관점에서의 영상 표현 방식과 퀄리티 기준 정의 2) 생성형 AI 기반 영상 제작 운영 • 생성형 AI 툴을 활용한 영상 제작 및 반복 개선 • 이미지 생성, 모션 생성,…",
   "tools": [],
   "deadline": null,
   "salary": "",
-  "avg_salary": 6345,
-  "avg_salary_src": "사람인 기업정보",
+  "avg_salary": null,
+  "avg_salary_src": "",
   "employees": null,
   "jp_rating": null,
   "jp_reviews": null,
   "jp_url": "",
-  "co_size": "중소기업",
-  "revenue": 470225,
-  "revenue_year": "2025",
-  "revenue_growth": -42.0,
-  "revenue_trend": "down",
+  "co_size": "",
+  "revenue": null,
+  "revenue_year": "",
+  "revenue_growth": null,
+  "revenue_trend": "",
   "kind": "job",
   "rv": 9,
-  "first_seen": "2026-12-20T10:23:01+09:00",
-  "last_seen": "2026-12-21T10:31:02+09:00"
+  "first_seen": "2026-12-21T22:27:02+09:00",
+  "last_seen": "2026-12-21T22:27:02+09:00"
+ },
+ {
+  "source": "remember",
+  "url": "https://career.rememberapp.co.kr/job/posting/362107",
+  "title": "의료영상 AI Technical Application Specialist",
+  "company": "모니터코퍼레이션(주)",
+  "location": "서울특별시 전체",
+  "employment": "",
+  "summary": "•현장 방문을 통한 AI 솔루션 설치 지원·교육·트러블슈팅 및 의료진 피드백 수집 (외근업무 80%) • 의료영상 데이터 연계 환경 관리, 기술적 이슈 분석 및 서비스 운영 안정성 확보 • 의료진 대상 솔루션 활용 지원 및 임상 워크플로우 최적화 • 주요 의료진 및 고객사와의 관계 관리, VOC 분석 및 제품 활용 확대 기회 발굴 • 의료진의 임상연구 및 학술활동 지원, 연구 관련 기술적…",
+  "tools": [],
+  "deadline": "2027-01-03",
+  "salary": "",
+  "avg_salary": 6546,
+  "avg_salary_src": "사람인 기업정보",
+  "employees": null,
+  "jp_rating": 5.0,
+  "jp_reviews": 1,
+  "jp_url": "https://www.jobplanet.co.kr/companies/366555/reviews",
+  "co_size": "중소기업",
+  "revenue": 48243,
+  "revenue_year": "2025",
+  "revenue_growth": 162.9,
+  "revenue_trend": "up",
+  "kind": "job",
+  "rv": 9,
+  "first_seen": "2026-12-21T22:27:02+09:00",
+  "last_seen": "2026-12-21T22:27:02+09:00"
  },
  {
   "source": "linkedin",
@@ -78,7 +109,34 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-20T10:23:01+09:00",
-  "last_seen": "2026-12-21T10:31:02+09:00"
+  "last_seen": "2026-12-21T22:27:02+09:00"
+ },
+ {
+  "source": "linkedin",
+  "url": "https://www.linkedin.com/jobs/view/4499632828",
+  "title": "유튜브 컨텐츠PD",
+  "company": "(주)리얼피에셋컨설팅",
+  "location": "서울",
+  "employment": "",
+  "summary": "[채용] 유튜브 박병찬의 부자병법 | 크리에이터 PD 모집 단순히 영상을 잘 편집하는 사람이 아닌, 콘텐츠의 방향을 함께 고민하고 새로운 시도를 만들어 나갈 크리에이터를 찾습니다. 26만 명의 구독자를 보유한 부동산 전문 유튜브 채널 ‘박병찬의 부자병법’에서 기획, 촬영, 편집, 디자인, AI 활용까지 영상 제작 전반을 함께할 동료를 모집합니다. 부동산이라는 전문적인 분야를 더 쉽고, 재미…",
+  "tools": [],
+  "deadline": null,
+  "salary": "",
+  "avg_salary": 6345,
+  "avg_salary_src": "사람인 기업정보",
+  "employees": null,
+  "jp_rating": null,
+  "jp_reviews": null,
+  "jp_url": "",
+  "co_size": "중소기업",
+  "revenue": 470225,
+  "revenue_year": "2025",
+  "revenue_growth": -42.0,
+  "revenue_trend": "down",
+  "kind": "job",
+  "rv": 9,
+  "first_seen": "2026-12-20T10:23:01+09:00",
+  "last_seen": "2026-12-21T22:27:02+09:00"
  },
  {
   "source": "albamon",
@@ -105,7 +163,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-12-19T19:57:05+09:00",
-  "last_seen": "2026-12-21T10:31:02+09:00"
+  "last_seen": "2026-12-21T22:27:02+09:00"
  },
  {
   "source": "wanted",
@@ -159,7 +217,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-12-17T20:52:15+09:00",
-  "last_seen": "2026-12-21T10:31:02+09:00"
+  "last_seen": "2026-12-21T22:27:02+09:00"
  },
  {
   "source": "albamon",
@@ -186,7 +244,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-12-16T18:56:41+09:00",
-  "last_seen": "2026-12-21T10:31:02+09:00"
+  "last_seen": "2026-12-21T22:27:02+09:00"
  },
  {
   "source": "remember",
@@ -324,7 +382,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-12-14T19:10:17+09:00",
-  "last_seen": "2026-12-21T10:31:02+09:00"
+  "last_seen": "2026-12-21T22:27:02+09:00"
  },
  {
   "source": "wanted",
@@ -491,7 +549,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-13T18:44:56+09:00",
-  "last_seen": "2026-12-21T10:31:02+09:00"
+  "last_seen": "2026-12-21T22:27:02+09:00"
  },
  {
   "source": "mediajob",
@@ -518,7 +576,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-13T18:44:56+09:00",
-  "last_seen": "2026-12-21T10:31:02+09:00"
+  "last_seen": "2026-12-21T22:27:02+09:00"
  },
  {
   "source": "mediajob",
@@ -545,7 +603,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-12T20:57:12+09:00",
-  "last_seen": "2026-12-21T10:31:02+09:00"
+  "last_seen": "2026-12-21T22:27:02+09:00"
  },
  {
   "source": "wanted",
@@ -819,7 +877,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-01T20:09:25+09:00",
-  "last_seen": "2026-12-21T10:31:02+09:00"
+  "last_seen": "2026-12-21T22:27:02+09:00"
  },
  {
   "source": "incruit",
@@ -873,7 +931,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-29T12:12:02+09:00",
-  "last_seen": "2026-12-21T10:31:02+09:00"
+  "last_seen": "2026-12-21T22:27:02+09:00"
  },
  {
   "source": "albamon",
@@ -927,7 +985,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-24T15:20:15+09:00",
-  "last_seen": "2026-12-21T10:31:02+09:00"
+  "last_seen": "2026-12-21T22:27:02+09:00"
  },
  {
   "source": "linkedin",
@@ -959,7 +1017,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-23T12:02:07+09:00",
-  "last_seen": "2026-12-21T10:31:02+09:00"
+  "last_seen": "2026-12-21T22:27:02+09:00"
  },
  {
   "source": "wanted",
@@ -1297,7 +1355,7 @@
   "kind": "job",
   "rv": 4,
   "first_seen": "2026-10-22T19:30:53+09:00",
-  "last_seen": "2026-12-21T10:31:02+09:00"
+  "last_seen": "2026-12-21T22:27:02+09:00"
  },
  {
   "source": "wanted",
