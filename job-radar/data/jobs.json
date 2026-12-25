@@ -1,10 +1,37 @@
 [
  {
+  "source": "mediajob",
+  "url": "https://www.mediajob.co.kr/recruit/recruit.htm?cmd=view&rec_idx=327519",
+  "title": "영상편집(경력)",
+  "company": "대구텍유한책임회사",
+  "location": "대구 광역시 달성군 가창면 가창로 1040",
+  "employment": "정규직",
+  "summary": "영상편집(경력) 모집분야 및 모집인원 채 용 구 분 채 용 분 야 채 용 인 원 경 력 영상편집 0 명 근 무 지 : 대 구 직 무 내 용 내 용 · 기업 홍보, 제품 시연 영상 편집 · 인스타 릴스, 유튜브 쇼츠 등 SNS 채널용 세로형 숏품 콘텐츠 기획 및 편집 지 원 자 격 자 격 구 분 지 원 자 격 학 력 4년제 대학교 졸업 혹은 동등 이상의 학위 소지자 전 공 영상 방송 미디어,…",
+  "tools": [],
+  "deadline": "2027-01-04",
+  "salary": "",
+  "avg_salary": null,
+  "avg_salary_src": "",
+  "employees": null,
+  "jp_rating": null,
+  "jp_reviews": null,
+  "jp_url": "",
+  "co_size": "",
+  "revenue": null,
+  "revenue_year": "",
+  "revenue_growth": null,
+  "revenue_trend": "",
+  "kind": "job",
+  "rv": 9,
+  "first_seen": "2026-12-25T21:32:03+09:00",
+  "last_seen": "2026-12-25T21:32:03+09:00"
+ },
+ {
   "source": "wanted",
   "url": "https://www.wanted.co.kr/wd/404722",
   "title": "AI 콘텐츠 PD | 캐릭터·IP 콘텐츠 기획",
   "company": "모다이브",
-  "location": "서울 중구 퇴계로36길 2, 1113",
+  "location": "서울",
   "employment": "",
   "summary": "모잇의 AI 콘텐츠 PD는 여성향 콘텐츠의 기획부터 제작, 공개, 마케팅까지 맡습니다. 두 인물의 관계가 달라지는 순간을 중심으로 에피소드를 구성하고, 감정선이 잘 드러나는 장면을 골라 생성형 AI로 캐릭터 이미지와 티저 영상을 직접 만듭니다. 모다이브는 MBC 사내벤처로 출발한 AI 엔터테인먼트 팀입니다. 웹툰·웹소설·드라마의 원작 IP와 오리지널 세계관을 바탕으로, 팬들이 좋아하는 인물…",
   "tools": [],
@@ -24,14 +51,14 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-25T11:44:27+09:00",
-  "last_seen": "2026-12-25T11:44:27+09:00"
+  "last_seen": "2026-12-25T21:32:03+09:00"
  },
  {
   "source": "wanted",
   "url": "https://www.wanted.co.kr/wd/404638",
   "title": "[인턴]AI 콘텐츠 PD | 캐릭터·IP 콘텐츠 기획",
   "company": "모다이브",
-  "location": "서울 중구 퇴계로36길 2, 1113",
+  "location": "서울",
   "employment": "",
   "summary": "좋아하는 여성향 작품에서 두 사람의 관계가 달라지는 순간을 짧은 티저로 만든다면, 어떤 장면을 고르시겠어요? 모잇의 AI 콘텐츠 PD 인턴은 여성향 콘텐츠를 기획하고 제작합니다. 인물의 감정선이 잘 드러나는 장면을 직접 고르고 스토리보드를 그린 뒤, 생성형 AI로 캐릭터 이미지와 영상을 만듭니다. 작가·개발팀과 시안을 다듬고 공개 후 팬들의 반응까지 확인합니다. 3개월 후 정규직 전환형 인…",
   "tools": [],
@@ -51,14 +78,14 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-25T11:44:27+09:00",
-  "last_seen": "2026-12-25T11:44:27+09:00"
+  "last_seen": "2026-12-25T21:32:03+09:00"
  },
  {
   "source": "wanted",
   "url": "https://www.wanted.co.kr/wd/404474",
   "title": "AI 영상 디렉터",
   "company": "인핸스(Enhans)",
-  "location": "서울 서초구 서초중앙로8길 89-17",
+  "location": "서울",
   "employment": "",
   "summary": "인핸스(Enhans)는 데이터·AI 기반 문제 해결을 통해 기업의 의사결정 수준을 혁신하는 기술 기업입니다. 인핸스는 글로벌 시장으로의 본격 확장 단계에 있습니다. 해외 기업과의 협력, 데이터 모델 공동 개발, Cross-border 프로젝트 등을 통해 아시아 기반 Decision Intelligence 리더로 자리 잡아가고 있습니다. 현재 인핸스는 스케일업 국면에 진입했으며, 우수한 인재…",
   "tools": [],
@@ -78,14 +105,14 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-25T11:44:27+09:00",
-  "last_seen": "2026-12-25T11:44:27+09:00"
+  "last_seen": "2026-12-25T21:32:03+09:00"
  },
  {
   "source": "wanted",
   "url": "https://www.wanted.co.kr/wd/404865",
   "title": "[Vigloo] AI 크리에이터 (1년 계약직)",
   "company": "스푼랩스",
-  "location": "서울 강남구 테헤란로4길 14, 12~13F",
+  "location": "서울",
   "employment": "",
   "summary": "===== 글로벌 숏드라마 플랫폼, Vigloo와 함께 하실 AI Creator를 지금 찾고 있어요 최초 계약 기간은 1년이며, 종료 시점에 내부 논의를 거쳐 계약 기간 연장 혹은 전환이 결정될 수 있습니다. ===== [Vigloo AI Studio 팀을 소개합니다] Vigloo AI Studio 팀은 이런 일을 해요! • 단순한 AI 이미지 및 영상 생성을 넘어, 대본의 스토리와 연출…",
   "tools": [
@@ -108,14 +135,14 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-25T11:44:27+09:00",
-  "last_seen": "2026-12-25T11:44:27+09:00"
+  "last_seen": "2026-12-25T21:32:03+09:00"
  },
  {
   "source": "wanted",
   "url": "https://www.wanted.co.kr/wd/395657",
   "title": "재테크 유튜브 채널 영상/콘텐츠 PD",
   "company": "팬딩(Fanding)",
-  "location": "서울 강남구 선릉로92길 36, 1~5층, 7~8층",
+  "location": "서울",
   "employment": "",
   "summary": "안녕하세요, 크리에이터와 팬을 위한 글로벌 팬덤 플랫폼, 팬딩입니다. 팬딩은 주식·암호화폐·부동산 유튜버부터 버추얼 아이돌, 서브컬처 IP, 인플루언서까지 탄탄한 팬덤을 가진 다양한 크리에이터 및 기업과 함께 공식 팬 커뮤니티를 구축하고, 더 깊이 있는 팬 경험을 만들어가고 있습니다. 현재 팬딩은 1,500개 이상의 파트너 크리에이터, 130만 명 이상의 팬 유저와 함께 성장하고 있으며,…",
   "tools": [
@@ -140,14 +167,14 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-25T11:44:27+09:00",
-  "last_seen": "2026-12-25T11:44:27+09:00"
+  "last_seen": "2026-12-25T21:32:03+09:00"
  },
  {
   "source": "wanted",
   "url": "https://www.wanted.co.kr/wd/404403",
   "title": "의료영상 AI Technical Application Specialist",
   "company": "모니터코퍼레이션",
-  "location": "강남구 서초동 강남대로 311, 드림플러스 강남 9층",
+  "location": "서울",
   "employment": "",
   "summary": "[회사소개] 모니터코퍼레이션(주)은 의료영상을 분석하는 인공지능 솔루션을 개발합니다. 전문의와 협업하여 의료현장의 니즈를 파악하고, 실제 의료기관에서 활용할 수 있는 AI 솔루션을 만들어가고 있습니다. 솔루션의 가치를 더 많은 의료기관과 고객에게 전달하고, 함께 시장을 선도해 나갈 동료를 기다립니다. [직무소개] • 의료영상 AI솔루션의 성공적인 도입과 안정적인 운영을 지원하며, 의료기관의…",
   "tools": [],
@@ -167,7 +194,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-25T11:44:27+09:00",
-  "last_seen": "2026-12-25T11:44:27+09:00"
+  "last_seen": "2026-12-25T21:32:03+09:00"
  },
  {
   "source": "mediajob",
@@ -194,7 +221,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-24T21:44:06+09:00",
-  "last_seen": "2026-12-25T11:44:27+09:00"
+  "last_seen": "2026-12-25T21:32:03+09:00"
  },
  {
   "source": "albamon",
@@ -221,7 +248,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-12-24T11:53:54+09:00",
-  "last_seen": "2026-12-25T11:44:27+09:00"
+  "last_seen": "2026-12-25T21:32:03+09:00"
  },
  {
   "source": "albamon",
@@ -248,7 +275,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-12-24T11:53:54+09:00",
-  "last_seen": "2026-12-25T11:44:27+09:00"
+  "last_seen": "2026-12-25T21:32:03+09:00"
  },
  {
   "source": "remember",
@@ -307,7 +334,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-22T21:55:06+09:00",
-  "last_seen": "2026-12-25T11:44:27+09:00"
+  "last_seen": "2026-12-25T21:32:03+09:00"
  },
  {
   "source": "mediajob",
@@ -450,33 +477,6 @@
  },
  {
   "source": "linkedin",
-  "url": "https://www.linkedin.com/jobs/view/4499632828",
-  "title": "유튜브 컨텐츠PD",
-  "company": "(주)리얼피에셋컨설팅",
-  "location": "서울",
-  "employment": "",
-  "summary": "[채용] 유튜브 박병찬의 부자병법 | 크리에이터 PD 모집 단순히 영상을 잘 편집하는 사람이 아닌, 콘텐츠의 방향을 함께 고민하고 새로운 시도를 만들어 나갈 크리에이터를 찾습니다. 26만 명의 구독자를 보유한 부동산 전문 유튜브 채널 ‘박병찬의 부자병법’에서 기획, 촬영, 편집, 디자인, AI 활용까지 영상 제작 전반을 함께할 동료를 모집합니다. 부동산이라는 전문적인 분야를 더 쉽고, 재미…",
-  "tools": [],
-  "deadline": null,
-  "salary": "",
-  "avg_salary": 6345,
-  "avg_salary_src": "사람인 기업정보",
-  "employees": null,
-  "jp_rating": null,
-  "jp_reviews": null,
-  "jp_url": "",
-  "co_size": "중소기업",
-  "revenue": 470225,
-  "revenue_year": "2025",
-  "revenue_growth": -42.0,
-  "revenue_trend": "down",
-  "kind": "job",
-  "rv": 9,
-  "first_seen": "2026-12-20T10:23:01+09:00",
-  "last_seen": "2026-12-25T11:44:27+09:00"
- },
- {
-  "source": "linkedin",
   "url": "https://www.linkedin.com/jobs/view/4501422596",
   "title": "[채용] 유튜브 박병찬의 부자병법 | 크리에이터 PD 모집",
   "company": "RealPAsset",
@@ -497,6 +497,33 @@
   "revenue_year": "",
   "revenue_growth": null,
   "revenue_trend": "",
+  "kind": "job",
+  "rv": 9,
+  "first_seen": "2026-12-20T10:23:01+09:00",
+  "last_seen": "2026-12-25T21:32:03+09:00"
+ },
+ {
+  "source": "linkedin",
+  "url": "https://www.linkedin.com/jobs/view/4499632828",
+  "title": "유튜브 컨텐츠PD",
+  "company": "(주)리얼피에셋컨설팅",
+  "location": "서울",
+  "employment": "",
+  "summary": "[채용] 유튜브 박병찬의 부자병법 | 크리에이터 PD 모집 단순히 영상을 잘 편집하는 사람이 아닌, 콘텐츠의 방향을 함께 고민하고 새로운 시도를 만들어 나갈 크리에이터를 찾습니다. 26만 명의 구독자를 보유한 부동산 전문 유튜브 채널 ‘박병찬의 부자병법’에서 기획, 촬영, 편집, 디자인, AI 활용까지 영상 제작 전반을 함께할 동료를 모집합니다. 부동산이라는 전문적인 분야를 더 쉽고, 재미…",
+  "tools": [],
+  "deadline": null,
+  "salary": "",
+  "avg_salary": 6345,
+  "avg_salary_src": "사람인 기업정보",
+  "employees": null,
+  "jp_rating": null,
+  "jp_reviews": null,
+  "jp_url": "",
+  "co_size": "중소기업",
+  "revenue": 470225,
+  "revenue_year": "2025",
+  "revenue_growth": -42.0,
+  "revenue_trend": "down",
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-20T10:23:01+09:00",
@@ -581,7 +608,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-12-17T20:52:15+09:00",
-  "last_seen": "2026-12-25T11:44:27+09:00"
+  "last_seen": "2026-12-25T21:32:03+09:00"
  },
  {
   "source": "albamon",
@@ -611,33 +638,6 @@
   "last_seen": "2026-12-24T11:53:54+09:00"
  },
  {
-  "source": "remember",
-  "url": "https://career.rememberapp.co.kr/job/posting/361447",
-  "title": "AI 애니메이션 스토리보드/콘티 작가",
-  "company": "(주)니우스엔",
-  "location": "서울특별시 강남구",
-  "employment": "",
-  "summary": "• 시나리오와 연출 의도를 바탕으로 한 그림 콘티 제작 • 캐릭터의 감정, 연기와 동작이 드러나는 장면 구성 • 숏 사이즈, 카메라 앵글과 움직임, 인물 동선 설계 • 감독, 연출자, 애니메이터 및 제작팀과의 협업 및 피드백 반영 • 필요시 스토리보드 기반의 애니메틱 제작 및 수정 지원 • 프로젝트 일정에 따른 제작팀 공동 작업 및 리뷰 참여 • 영화 또는 애니메이션 분야에서 그림 콘티·스…",
-  "tools": [],
-  "deadline": "2027-02-19",
-  "salary": "",
-  "avg_salary": 5043,
-  "avg_salary_src": "사람인 기업정보",
-  "employees": null,
-  "jp_rating": 2.4,
-  "jp_reviews": 9,
-  "jp_url": "https://www.jobplanet.co.kr/companies/508149/reviews",
-  "co_size": "",
-  "revenue": null,
-  "revenue_year": "",
-  "revenue_growth": null,
-  "revenue_trend": "",
-  "kind": "job",
-  "rv": 9,
-  "first_seen": "2026-12-16T18:56:41+09:00",
-  "last_seen": "2026-12-18T20:32:54+09:00"
- },
- {
   "source": "wanted",
   "url": "https://www.wanted.co.kr/wd/403444",
   "title": "AI 드라마 크리에이터",
@@ -665,7 +665,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-16T10:28:26+09:00",
-  "last_seen": "2026-12-25T11:44:27+09:00"
+  "last_seen": "2026-12-25T21:32:03+09:00"
  },
  {
   "source": "wanted",
@@ -692,7 +692,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-14T19:10:17+09:00",
-  "last_seen": "2026-12-25T11:44:27+09:00"
+  "last_seen": "2026-12-25T21:32:03+09:00"
  },
  {
   "source": "albamon",
@@ -719,7 +719,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-12-14T19:10:17+09:00",
-  "last_seen": "2026-12-25T11:44:27+09:00"
+  "last_seen": "2026-12-25T21:32:03+09:00"
  },
  {
   "source": "mediajob",
@@ -746,7 +746,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-13T18:44:56+09:00",
-  "last_seen": "2026-12-25T11:44:27+09:00"
+  "last_seen": "2026-12-25T21:32:03+09:00"
  },
  {
   "source": "mediajob",
@@ -773,7 +773,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-13T18:44:56+09:00",
-  "last_seen": "2026-12-25T11:44:27+09:00"
+  "last_seen": "2026-12-25T21:32:03+09:00"
  },
  {
   "source": "wanted",
@@ -804,7 +804,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-12T20:57:12+09:00",
-  "last_seen": "2026-12-25T11:44:27+09:00"
+  "last_seen": "2026-12-25T21:32:03+09:00"
  },
  {
   "source": "wanted",
@@ -831,7 +831,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-12T20:57:12+09:00",
-  "last_seen": "2026-12-25T11:44:27+09:00"
+  "last_seen": "2026-12-25T21:32:03+09:00"
  },
  {
   "source": "wanted",
@@ -858,7 +858,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-12T20:57:12+09:00",
-  "last_seen": "2026-12-25T11:44:27+09:00"
+  "last_seen": "2026-12-25T21:32:03+09:00"
  },
  {
   "source": "mediajob",
@@ -885,7 +885,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-12T20:57:12+09:00",
-  "last_seen": "2026-12-25T11:44:27+09:00"
+  "last_seen": "2026-12-25T21:32:03+09:00"
  },
  {
   "source": "wanted",
@@ -966,7 +966,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-01T20:09:25+09:00",
-  "last_seen": "2026-12-24T21:44:06+09:00"
+  "last_seen": "2026-12-25T21:32:03+09:00"
  },
  {
   "source": "albamon",
@@ -993,7 +993,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-29T12:12:02+09:00",
-  "last_seen": "2026-12-25T11:44:27+09:00"
+  "last_seen": "2026-12-25T21:32:03+09:00"
  },
  {
   "source": "incruit",
@@ -1020,7 +1020,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-24T15:20:15+09:00",
-  "last_seen": "2026-12-24T21:44:06+09:00"
+  "last_seen": "2026-12-25T21:32:03+09:00"
  },
  {
   "source": "linkedin",
@@ -1052,7 +1052,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-23T12:02:07+09:00",
-  "last_seen": "2026-12-25T11:44:27+09:00"
+  "last_seen": "2026-12-25T21:32:03+09:00"
  },
  {
   "source": "wanted",
@@ -1116,7 +1116,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-15T11:05:38+09:00",
-  "last_seen": "2026-12-25T11:44:27+09:00"
+  "last_seen": "2026-12-25T21:32:03+09:00"
  },
  {
   "source": "wanted",
@@ -1201,7 +1201,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-10T22:42:22+09:00",
-  "last_seen": "2026-12-25T11:44:27+09:00"
+  "last_seen": "2026-12-25T21:32:03+09:00"
  },
  {
   "source": "jobkorea",
@@ -1255,7 +1255,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-12-25T11:44:27+09:00"
+  "last_seen": "2026-12-25T21:32:03+09:00"
  },
  {
   "source": "jobkorea",
@@ -1282,7 +1282,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-12-25T11:44:27+09:00"
+  "last_seen": "2026-12-25T21:32:03+09:00"
  },
  {
   "source": "jobkorea",
@@ -1309,7 +1309,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-12-25T11:44:27+09:00"
+  "last_seen": "2026-12-25T21:32:03+09:00"
  },
  {
   "source": "jobkorea",
@@ -1336,7 +1336,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-12-25T11:44:27+09:00"
+  "last_seen": "2026-12-25T21:32:03+09:00"
  },
  {
   "source": "saramin",
@@ -1390,34 +1390,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-10-20T10:12:56+09:00",
-  "last_seen": "2026-12-25T11:44:27+09:00"
- },
- {
-  "source": "jobkorea",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50198677",
-  "title": "[와트니] AI 숏드라마 인턴 PD 채용",
-  "company": "㈜와트니",
-  "location": "경기 용인시 수지구 광교호수로378번길 16-1 (상현동) 1층",
-  "employment": "인턴",
-  "summary": "㈜와트니에서 인턴 신입 채용을 진행합니다. 근무지는 경기 용인시 수지구 광교호수로378번길 16-1 (상현동)이며, 자세한 조건은 공고를 통해 확인할 수 있습니다.",
-  "tools": [],
-  "deadline": "상시",
-  "salary": "연 3,000~3,012만원",
-  "avg_salary": 6321,
-  "avg_salary_src": "사람인 기업정보",
-  "employees": null,
-  "jp_rating": null,
-  "jp_reviews": null,
-  "jp_url": "https://www.jobplanet.co.kr/companies/543441/reviews",
-  "co_size": "중소기업",
-  "revenue": null,
-  "revenue_year": "",
-  "revenue_growth": null,
-  "revenue_trend": "",
-  "kind": "job",
-  "rv": 9,
-  "first_seen": "2026-10-20T10:12:56+09:00",
-  "last_seen": "2026-12-18T20:32:54+09:00"
+  "last_seen": "2026-12-25T21:32:03+09:00"
  },
  {
   "source": "saramin",
