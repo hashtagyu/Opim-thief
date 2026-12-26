@@ -1,66 +1,70 @@
 {
- "updated_at": "2026-12-25T21:32:03+09:00",
- "finished_at": "2026-12-25T21:58:37+09:00",
- "total": 53,
+ "updated_at": "2026-12-26T11:35:33+09:00",
+ "finished_at": "2026-12-26T12:01:03+09:00",
+ "total": 51,
  "salary": {
-  "todo": 2,
-  "checked": 0,
-  "found": 0
+  "todo": 6,
+  "checked": 6,
+  "found": 1
  },
  "jobplanet_rating": {
-  "todo": 38,
+  "todo": 36,
   "checked": 0,
   "found": 0
  },
  "company_info": {
-  "todo": 0,
-  "checked": 0
+  "todo": 1,
+  "checked": 1
  },
  "sites": {
   "saramin": {
    "label": "사람인",
+   "ok": true,
+   "count": 0,
+   "found": 11994,
+   "excluded": 11994,
+   "new": 0,
+   "requests": 429,
+   "error": null,
+   "checked_at": "2026-12-26T11:35:33+09:00",
+   "last_success": "2026-12-26T11:35:33+09:00",
+   "partial": true,
+   "warnings": [
+    "시간 예산 초과: 상세 일부 생략"
+   ],
+   "seconds": 1501.4,
+   "total": 1
+  },
+  "wanted": {
+   "label": "원티드",
    "ok": false,
    "count": 0,
    "found": 0,
    "excluded": 0,
    "new": 0,
-   "requests": 2,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/recruit?searchType=search&recruitSort=reg_dt&recruitPageCount=40&recruitPage=1&searchword=%EC%99%B8%EC%A3%BC (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.saramin.co.kr",
-   "checked_at": "2026-12-25T21:32:03+09:00",
-   "last_success": "2026-12-24T21:44:06+09:00",
-   "warnings": [
-    "프리랜서: ConnectTimeout: HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/recruit?searchType=search&recruitSort=reg_dt&recruitPageCount=40&recruitPa",
-    "외주: ConnectTimeout: HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/recruit?searchType=search&recruitSort=reg_dt&recruitPageCount=40&recruitPage"
-   ],
-   "seconds": 90.4,
-   "total": 2
-  },
-  "wanted": {
-   "label": "원티드",
-   "ok": true,
-   "count": 13,
-   "found": 255,
-   "excluded": 242,
-   "new": 0,
-   "requests": 24,
-   "error": null,
-   "checked_at": "2026-12-25T21:32:03+09:00",
+   "requests": 4,
+   "error": "차단됨: HTTP 403",
+   "checked_at": "2026-12-26T11:35:33+09:00",
+   "blocked": true,
    "last_success": "2026-12-25T21:32:03+09:00",
-   "warnings": [],
-   "seconds": 73.8,
+   "warnings": [
+    "프리랜서: blocked (HTTP 403)",
+    "외주: blocked (HTTP 403)"
+   ],
+   "seconds": 9.7,
    "total": 17
   },
   "jobkorea": {
    "label": "잡코리아",
    "ok": true,
    "count": 5,
-   "found": 7472,
-   "excluded": 7467,
+   "found": 7508,
+   "excluded": 7503,
    "new": 0,
-   "requests": 575,
+   "requests": 577,
    "error": null,
-   "checked_at": "2026-12-25T21:32:03+09:00",
-   "last_success": "2026-12-25T21:32:03+09:00",
+   "checked_at": "2026-12-26T11:35:33+09:00",
+   "last_success": "2026-12-26T11:35:33+09:00",
    "partial": true,
    "warnings": [
     "시간 예산 초과: 상세 일부 생략"
@@ -77,27 +81,25 @@
    "new": 0,
    "requests": 16,
    "error": null,
-   "checked_at": "2026-12-25T21:32:03+09:00",
-   "last_success": "2026-12-25T21:32:03+09:00",
+   "checked_at": "2026-12-26T11:35:33+09:00",
+   "last_success": "2026-12-26T11:35:33+09:00",
    "warnings": [],
-   "seconds": 42.7,
+   "seconds": 40.3,
    "total": 0
   },
   "incruit": {
    "label": "인크루트",
    "ok": true,
    "count": 2,
-   "found": 174,
-   "excluded": 172,
+   "found": 172,
+   "excluded": 170,
    "new": 0,
-   "requests": 21,
+   "requests": 19,
    "error": null,
-   "checked_at": "2026-12-25T21:32:03+09:00",
-   "last_success": "2026-12-25T21:32:03+09:00",
-   "warnings": [
-    "detail https://job.incruit.com/jobdb_info/jobpost.asp?job=2612110001332: HTTPError"
-   ],
-   "seconds": 80.1,
+   "checked_at": "2026-12-26T11:35:33+09:00",
+   "last_success": "2026-12-26T11:35:33+09:00",
+   "warnings": [],
+   "seconds": 60.0,
    "total": 2
   },
   "rocketpunch": {
@@ -109,7 +111,7 @@
    "new": 0,
    "requests": 3,
    "error": "차단됨: HTTP 403",
-   "checked_at": "2026-12-25T21:32:03+09:00",
+   "checked_at": "2026-12-26T11:35:33+09:00",
    "blocked": true,
    "last_success": "2026-11-04T11:39:02+09:00",
    "warnings": [
@@ -117,7 +119,7 @@
     "외주: blocked (HTTP 403)",
     "부업: blocked (HTTP 403)"
    ],
-   "seconds": 6.4,
+   "seconds": 4.8,
    "total": 0
   },
   "jobplanet": {
@@ -129,7 +131,7 @@
    "new": 0,
    "requests": 3,
    "error": "차단됨: HTTP 403",
-   "checked_at": "2026-12-25T21:32:03+09:00",
+   "checked_at": "2026-12-26T11:35:33+09:00",
    "blocked": true,
    "last_success": "2026-11-10T22:42:22+09:00",
    "warnings": [
@@ -137,7 +139,7 @@
     "외주: blocked (HTTP 403)",
     "부업: blocked (HTTP 403)"
    ],
-   "seconds": 6.7,
+   "seconds": 8.8,
    "total": 2
   },
   "remember": {
@@ -149,26 +151,26 @@
    "new": 0,
    "requests": 16,
    "error": null,
-   "checked_at": "2026-12-25T21:32:03+09:00",
-   "last_success": "2026-12-25T21:32:03+09:00",
+   "checked_at": "2026-12-26T11:35:33+09:00",
+   "last_success": "2026-12-26T11:35:33+09:00",
    "warnings": [],
-   "seconds": 42.3,
+   "seconds": 42.9,
    "total": 4
   },
   "mediajob": {
    "label": "미디어잡",
    "ok": true,
-   "count": 7,
+   "count": 6,
    "found": 35,
-   "excluded": 28,
-   "new": 1,
-   "requests": 20,
+   "excluded": 29,
+   "new": 0,
+   "requests": 16,
    "error": null,
-   "checked_at": "2026-12-25T21:32:03+09:00",
-   "last_success": "2026-12-25T21:32:03+09:00",
+   "checked_at": "2026-12-26T11:35:33+09:00",
+   "last_success": "2026-12-26T11:35:33+09:00",
    "warnings": [],
-   "seconds": 85.0,
-   "total": 9
+   "seconds": 72.6,
+   "total": 8
   },
   "superintern": {
    "label": "슈퍼인턴",
@@ -179,9 +181,9 @@
    "new": 0,
    "requests": 1,
    "error": "RuntimeError: 사이트 보안 인증서(SSL) 오류로 접속 불가",
-   "checked_at": "2026-12-25T21:32:03+09:00",
+   "checked_at": "2026-12-26T11:35:33+09:00",
    "warnings": [],
-   "seconds": 10.5,
+   "seconds": 10.3,
    "total": 0
   },
   "editmon": {
@@ -193,7 +195,7 @@
    "new": 0,
    "requests": 3,
    "error": "차단됨: HTTP 403",
-   "checked_at": "2026-12-25T21:32:03+09:00",
+   "checked_at": "2026-12-26T11:35:33+09:00",
    "blocked": true,
    "last_success": "2026-11-26T13:19:18+09:00",
    "warnings": [
@@ -201,40 +203,37 @@
     "2: blocked (HTTP 403)",
     "3: blocked (HTTP 403)"
    ],
-   "seconds": 7.3,
+   "seconds": 8.5,
    "total": 1
   },
   "albamon": {
    "label": "알바몬",
    "ok": true,
    "count": 4,
-   "found": 87,
-   "excluded": 83,
+   "found": 88,
+   "excluded": 84,
    "new": 0,
-   "requests": 12,
+   "requests": 13,
    "error": null,
-   "checked_at": "2026-12-25T21:32:03+09:00",
-   "last_success": "2026-12-25T21:32:03+09:00",
+   "checked_at": "2026-12-26T11:35:33+09:00",
+   "last_success": "2026-12-26T11:35:33+09:00",
    "warnings": [],
-   "seconds": 34.0,
+   "seconds": 38.6,
    "total": 7
   },
   "linkedin": {
    "label": "LinkedIn",
    "ok": true,
    "count": 2,
-   "found": 37,
-   "excluded": 35,
+   "found": 47,
+   "excluded": 45,
    "new": 0,
    "requests": 7,
    "error": null,
-   "checked_at": "2026-12-25T21:32:03+09:00",
-   "last_success": "2026-12-25T21:32:03+09:00",
-   "warnings": [
-    "AI video creator: blocked (HTTP 429)",
-    "ComfyUI: blocked (HTTP 429)"
-   ],
-   "seconds": 18.6,
+   "checked_at": "2026-12-26T11:35:33+09:00",
+   "last_success": "2026-12-26T11:35:33+09:00",
+   "warnings": [],
+   "seconds": 20.2,
    "total": 3
   }
  }

@@ -1,32 +1,5 @@
 [
  {
-  "source": "mediajob",
-  "url": "https://www.mediajob.co.kr/recruit/recruit.htm?cmd=view&rec_idx=327519",
-  "title": "영상편집(경력)",
-  "company": "대구텍유한책임회사",
-  "location": "대구 광역시 달성군 가창면 가창로 1040",
-  "employment": "정규직",
-  "summary": "영상편집(경력) 모집분야 및 모집인원 채 용 구 분 채 용 분 야 채 용 인 원 경 력 영상편집 0 명 근 무 지 : 대 구 직 무 내 용 내 용 · 기업 홍보, 제품 시연 영상 편집 · 인스타 릴스, 유튜브 쇼츠 등 SNS 채널용 세로형 숏품 콘텐츠 기획 및 편집 지 원 자 격 자 격 구 분 지 원 자 격 학 력 4년제 대학교 졸업 혹은 동등 이상의 학위 소지자 전 공 영상 방송 미디어,…",
-  "tools": [],
-  "deadline": "2027-01-04",
-  "salary": "",
-  "avg_salary": null,
-  "avg_salary_src": "",
-  "employees": null,
-  "jp_rating": null,
-  "jp_reviews": null,
-  "jp_url": "",
-  "co_size": "",
-  "revenue": null,
-  "revenue_year": "",
-  "revenue_growth": null,
-  "revenue_trend": "",
-  "kind": "job",
-  "rv": 9,
-  "first_seen": "2026-12-25T21:32:03+09:00",
-  "last_seen": "2026-12-25T21:32:03+09:00"
- },
- {
   "source": "wanted",
   "url": "https://www.wanted.co.kr/wd/404722",
   "title": "AI 콘텐츠 PD | 캐릭터·IP 콘텐츠 기획",
@@ -37,13 +10,13 @@
   "tools": [],
   "deadline": "상시",
   "salary": "",
-  "avg_salary": null,
-  "avg_salary_src": "",
+  "avg_salary": 6900,
+  "avg_salary_src": "사람인 기업정보",
   "employees": null,
   "jp_rating": null,
   "jp_reviews": null,
   "jp_url": "",
-  "co_size": "",
+  "co_size": "중소기업",
   "revenue": null,
   "revenue_year": "",
   "revenue_growth": null,
@@ -64,13 +37,13 @@
   "tools": [],
   "deadline": "상시",
   "salary": "",
-  "avg_salary": null,
-  "avg_salary_src": "",
+  "avg_salary": 6900,
+  "avg_salary_src": "사람인 기업정보",
   "employees": null,
   "jp_rating": null,
   "jp_reviews": null,
   "jp_url": "",
-  "co_size": "",
+  "co_size": "중소기업",
   "revenue": null,
   "revenue_year": "",
   "revenue_growth": null,
@@ -221,7 +194,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-24T21:44:06+09:00",
-  "last_seen": "2026-12-25T21:32:03+09:00"
+  "last_seen": "2026-12-26T11:35:33+09:00"
  },
  {
   "source": "albamon",
@@ -248,7 +221,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-12-24T11:53:54+09:00",
-  "last_seen": "2026-12-25T21:32:03+09:00"
+  "last_seen": "2026-12-26T11:35:33+09:00"
  },
  {
   "source": "albamon",
@@ -275,7 +248,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-12-24T11:53:54+09:00",
-  "last_seen": "2026-12-25T21:32:03+09:00"
+  "last_seen": "2026-12-26T11:35:33+09:00"
  },
  {
   "source": "remember",
@@ -334,7 +307,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-22T21:55:06+09:00",
-  "last_seen": "2026-12-25T21:32:03+09:00"
+  "last_seen": "2026-12-26T11:35:33+09:00"
  },
  {
   "source": "mediajob",
@@ -500,7 +473,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-20T10:23:01+09:00",
-  "last_seen": "2026-12-25T21:32:03+09:00"
+  "last_seen": "2026-12-26T11:35:33+09:00"
  },
  {
   "source": "linkedin",
@@ -608,7 +581,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-12-17T20:52:15+09:00",
-  "last_seen": "2026-12-25T21:32:03+09:00"
+  "last_seen": "2026-12-26T11:35:33+09:00"
  },
  {
   "source": "albamon",
@@ -668,33 +641,6 @@
   "last_seen": "2026-12-25T21:32:03+09:00"
  },
  {
-  "source": "wanted",
-  "url": "https://www.wanted.co.kr/wd/403339",
-  "title": "2D·3D 애니메이션 생성 AI크리에이터",
-  "company": "니우스엔",
-  "location": "서울",
-  "employment": "",
-  "summary": "#회사 소개 ㈜니우스엔은 2D·3D 애니메이션과 생성형 AI 기술을 활용해 애니메이션 및 영상 제작의 패러다임을 바꾸고자 하는 목표를 가지고 독보적인 기술을 기반으로 스토리 분석부터 캐릭터, 연출, 사운드, 모션까지 제작 전 과정을 시스템화한 자체 AI 워크스테이션을 운영하고 있습니다. 니우스엔은 단순한 영상 제작사가 아니라 AI가 이야기를 이해하고 제작하는 Production System…",
-  "tools": [],
-  "deadline": "2027-03-14",
-  "salary": "",
-  "avg_salary": 5043,
-  "avg_salary_src": "사람인 기업정보",
-  "employees": null,
-  "jp_rating": 2.4,
-  "jp_reviews": 9,
-  "jp_url": "https://www.jobplanet.co.kr/companies/508149/reviews",
-  "co_size": "",
-  "revenue": null,
-  "revenue_year": "",
-  "revenue_growth": null,
-  "revenue_trend": "",
-  "kind": "job",
-  "rv": 9,
-  "first_seen": "2026-12-14T19:10:17+09:00",
-  "last_seen": "2026-12-25T21:32:03+09:00"
- },
- {
   "source": "albamon",
   "url": "https://www.albamon.com/jobs/detail/120778345",
   "title": "주식회사 티슈갤러리 숏폼,릴스,영상편집/SNS운영 담당 모집/시급15,000원+성과급,AI",
@@ -717,6 +663,33 @@
   "revenue_growth": null,
   "revenue_trend": "",
   "kind": "gig",
+  "rv": 9,
+  "first_seen": "2026-12-14T19:10:17+09:00",
+  "last_seen": "2026-12-26T11:35:33+09:00"
+ },
+ {
+  "source": "wanted",
+  "url": "https://www.wanted.co.kr/wd/403339",
+  "title": "2D·3D 애니메이션 생성 AI크리에이터",
+  "company": "니우스엔",
+  "location": "서울",
+  "employment": "",
+  "summary": "#회사 소개 ㈜니우스엔은 2D·3D 애니메이션과 생성형 AI 기술을 활용해 애니메이션 및 영상 제작의 패러다임을 바꾸고자 하는 목표를 가지고 독보적인 기술을 기반으로 스토리 분석부터 캐릭터, 연출, 사운드, 모션까지 제작 전 과정을 시스템화한 자체 AI 워크스테이션을 운영하고 있습니다. 니우스엔은 단순한 영상 제작사가 아니라 AI가 이야기를 이해하고 제작하는 Production System…",
+  "tools": [],
+  "deadline": "2027-03-14",
+  "salary": "",
+  "avg_salary": 5043,
+  "avg_salary_src": "사람인 기업정보",
+  "employees": null,
+  "jp_rating": 2.4,
+  "jp_reviews": 9,
+  "jp_url": "https://www.jobplanet.co.kr/companies/508149/reviews",
+  "co_size": "",
+  "revenue": null,
+  "revenue_year": "",
+  "revenue_growth": null,
+  "revenue_trend": "",
+  "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-14T19:10:17+09:00",
   "last_seen": "2026-12-25T21:32:03+09:00"
@@ -746,7 +719,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-13T18:44:56+09:00",
-  "last_seen": "2026-12-25T21:32:03+09:00"
+  "last_seen": "2026-12-26T11:35:33+09:00"
  },
  {
   "source": "mediajob",
@@ -773,7 +746,34 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-13T18:44:56+09:00",
-  "last_seen": "2026-12-25T21:32:03+09:00"
+  "last_seen": "2026-12-26T11:35:33+09:00"
+ },
+ {
+  "source": "mediajob",
+  "url": "https://www.mediajob.co.kr/recruit/recruit.htm?cmd=view&rec_idx=327382",
+  "title": "[인생2막] AI 드라마 PD 채용",
+  "company": "주식회사 인생2막",
+  "location": "경기 성남시 분당구 정자로 13",
+  "employment": "정규직",
+  "summary": "인생2막의 민담 드라마 유튜브, 함께 만들 크루를 찾습니다. 카메라도, 배우도, 세트도 없습니다. AI로 조선의 저잣거리를 만들고, 할머니가 들려주던 이야기를 드라마로 올립니다. 전·현직 PD들이 AI로 운영하는 수익화 유튜브 채널 전문 스튜디오 [인생2막] PD 채용에 작문 시험을 왜 보죠? 출신X 이력X 학벌X 저희는 오직 감각만 봅니다. • 끝까지 보게 만드는 이야기 • 클릭을 부르는…",
+  "tools": [],
+  "deadline": null,
+  "salary": "",
+  "avg_salary": null,
+  "avg_salary_src": "",
+  "employees": null,
+  "jp_rating": null,
+  "jp_reviews": null,
+  "jp_url": "",
+  "co_size": "",
+  "revenue": null,
+  "revenue_year": "",
+  "revenue_growth": null,
+  "revenue_trend": "",
+  "kind": "job",
+  "rv": 9,
+  "first_seen": "2026-12-12T20:57:12+09:00",
+  "last_seen": "2026-12-26T11:35:33+09:00"
  },
  {
   "source": "wanted",
@@ -843,33 +843,6 @@
   "summary": "변호사가 출연하는 유튜브 영상과 숏폼을 만듭니다. 법률 용어가 익숙하지 않은 사람도 이해할 수 있도록 영상의 흐름을 잡습니다. 댓글과 시청 데이터를 살펴 기존 채널에서 충분히 다루지 않았던 질문을 발굴하고, 숏폼으로 새로운 시청자 층의 반응을 확인합니다. 반응이 좋은 주제는 변호사와 논의해 후속 영상이나 시리즈로 발전시킵니다. • 변호사가 출연하는 유튜브 롱폼을 월 2편 내외로 편집합니다.…",
   "tools": [],
   "deadline": "2027-01-10",
-  "salary": "",
-  "avg_salary": null,
-  "avg_salary_src": "",
-  "employees": null,
-  "jp_rating": null,
-  "jp_reviews": null,
-  "jp_url": "",
-  "co_size": "",
-  "revenue": null,
-  "revenue_year": "",
-  "revenue_growth": null,
-  "revenue_trend": "",
-  "kind": "job",
-  "rv": 9,
-  "first_seen": "2026-12-12T20:57:12+09:00",
-  "last_seen": "2026-12-25T21:32:03+09:00"
- },
- {
-  "source": "mediajob",
-  "url": "https://www.mediajob.co.kr/recruit/recruit.htm?cmd=view&rec_idx=327382",
-  "title": "[인생2막] AI 드라마 PD 채용",
-  "company": "주식회사 인생2막",
-  "location": "경기 성남시 분당구 정자로 13",
-  "employment": "정규직",
-  "summary": "인생2막의 민담 드라마 유튜브, 함께 만들 크루를 찾습니다. 카메라도, 배우도, 세트도 없습니다. AI로 조선의 저잣거리를 만들고, 할머니가 들려주던 이야기를 드라마로 올립니다. 전·현직 PD들이 AI로 운영하는 수익화 유튜브 채널 전문 스튜디오 [인생2막] PD 채용에 작문 시험을 왜 보죠? 출신X 이력X 학벌X 저희는 오직 감각만 봅니다. • 끝까지 보게 만드는 이야기 • 클릭을 부르는…",
-  "tools": [],
-  "deadline": null,
   "salary": "",
   "avg_salary": null,
   "avg_salary_src": "",
@@ -966,7 +939,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-12-01T20:09:25+09:00",
-  "last_seen": "2026-12-25T21:32:03+09:00"
+  "last_seen": "2026-12-26T11:35:33+09:00"
  },
  {
   "source": "albamon",
@@ -993,7 +966,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-29T12:12:02+09:00",
-  "last_seen": "2026-12-25T21:32:03+09:00"
+  "last_seen": "2026-12-26T11:35:33+09:00"
  },
  {
   "source": "incruit",
@@ -1020,7 +993,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-24T15:20:15+09:00",
-  "last_seen": "2026-12-25T21:32:03+09:00"
+  "last_seen": "2026-12-26T11:35:33+09:00"
  },
  {
   "source": "linkedin",
@@ -1052,7 +1025,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-23T12:02:07+09:00",
-  "last_seen": "2026-12-25T21:32:03+09:00"
+  "last_seen": "2026-12-26T11:35:33+09:00"
  },
  {
   "source": "wanted",
@@ -1201,7 +1174,7 @@
   "kind": "gig",
   "rv": 9,
   "first_seen": "2026-11-10T22:42:22+09:00",
-  "last_seen": "2026-12-25T21:32:03+09:00"
+  "last_seen": "2026-12-26T11:35:33+09:00"
  },
  {
   "source": "jobkorea",
@@ -1255,7 +1228,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-12-25T21:32:03+09:00"
+  "last_seen": "2026-12-26T11:35:33+09:00"
  },
  {
   "source": "jobkorea",
@@ -1282,7 +1255,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-12-25T21:32:03+09:00"
+  "last_seen": "2026-12-26T11:35:33+09:00"
  },
  {
   "source": "jobkorea",
@@ -1309,7 +1282,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-12-25T21:32:03+09:00"
+  "last_seen": "2026-12-26T11:35:33+09:00"
  },
  {
   "source": "jobkorea",
@@ -1336,7 +1309,7 @@
   "kind": "job",
   "rv": 9,
   "first_seen": "2026-11-08T21:07:46+09:00",
-  "last_seen": "2026-12-25T21:32:03+09:00"
+  "last_seen": "2026-12-26T11:35:33+09:00"
  },
  {
   "source": "saramin",
@@ -1391,33 +1364,6 @@
   "rv": 9,
   "first_seen": "2026-10-20T10:12:56+09:00",
   "last_seen": "2026-12-25T21:32:03+09:00"
- },
- {
-  "source": "saramin",
-  "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55330331",
-  "title": "[와트니] [인턴] AI 숏드라마 PD 채용",
-  "company": "(주)와트니",
-  "location": "경기 용인시 수지구",
-  "employment": "인턴직",
-  "summary": "채용공고 상세",
-  "tools": [],
-  "deadline": "상시",
-  "salary": "",
-  "avg_salary": 6321,
-  "avg_salary_src": "사람인 기업정보",
-  "employees": null,
-  "jp_rating": null,
-  "jp_reviews": null,
-  "jp_url": "https://www.jobplanet.co.kr/companies/543441/reviews",
-  "co_size": "중소기업",
-  "revenue": null,
-  "revenue_year": "",
-  "revenue_growth": null,
-  "revenue_trend": "",
-  "kind": "job",
-  "rv": 4,
-  "first_seen": "2026-10-19T20:08:05+09:00",
-  "last_seen": "2026-12-18T20:32:54+09:00"
  },
  {
   "source": "jobplanet",
