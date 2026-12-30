@@ -3102,6 +3102,30 @@
   "src": "사람인",
   "v": 2
  },
+ "미래컴퓨터학원": {
+  "avg_salary": null,
+  "checked": "2026-12-30T22:04:26+09:00",
+  "co_checked": "2026-12-30T22:04:26+09:00",
+  "co_labels": [
+   "중소기업",
+   "학교/교육기관"
+  ],
+  "co_size": "중소기업",
+  "co_v": 1,
+  "csn": "a1ZZZC8zUlBJcmF4K1hZdlhnMUxqdz09",
+  "name": "미래컴퓨터학원",
+  "revenue": 94479,
+  "revenue_by_year": {
+   "2018": 99164,
+   "2019": 85867,
+   "2020": 84063,
+   "2021": 94479
+  },
+  "revenue_growth": 12.4,
+  "revenue_year": "2021",
+  "src": "사람인",
+  "v": 2
+ },
  "미스터픽": {
   "avg_salary": null,
   "checked": "2026-10-08T18:24:48+09:00",
@@ -10138,6 +10162,18 @@
    "2024": 273
   },
   "revenue_year": "2024",
+  "src": "사람인",
+  "v": 2
+ },
+ "핸드인캥거루": {
+  "avg_salary": null,
+  "checked": "2026-12-30T22:04:26+09:00",
+  "co_checked": "2026-12-30T22:04:26+09:00",
+  "co_labels": [],
+  "co_size": null,
+  "co_v": 1,
+  "csn": "R2FnV09UU210RlNhWWMxWWdPeldBUT09",
+  "name": "주식회사 핸드인캥거루",
   "src": "사람인",
   "v": 2
  },
